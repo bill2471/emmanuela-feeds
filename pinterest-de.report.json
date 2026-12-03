@@ -1,6 +1,6 @@
 {
  "generator": "pinterest-feed-de.js v0.3",
- "builtAt": "2026-12-01T19:10:54.409Z",
+ "builtAt": "2026-12-03T00:23:21.873Z",
  "apiVersionRequested": "2026-07",
  "apiVersionServed": "2026-07",
  "settings": {
@@ -82,7 +82,7 @@
  ],
  "categorySource": {
   "ok": true,
-  "why": "google-shopping-feed-v7.js sha256 a7ed451a4ab7 · 31 keywords · default 188 omitted"
+  "why": "google-shopping-feed-v7.js sha256 32eec873879d · 31 keywords · default 188 omitted"
  },
  "withCategory": 54,
  "perItem": [

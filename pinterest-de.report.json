@@ -1,6 +1,6 @@
 {
  "generator": "pinterest-feed-de.js v0.3",
- "builtAt": "2026-12-23T08:44:05.977Z",
+ "builtAt": "2026-12-24T08:47:46.412Z",
  "apiVersionRequested": "2026-07",
  "apiVersionServed": "2026-07",
  "settings": {
@@ -108,7 +108,7 @@
    "id": "4376273682467",
    "variant": "31372865798179",
    "position": 1,
-   "price": "52.00 EUR",
+   "price": "59.00 EUR",
    "availability": "in stock",
    "type": "Γυναικεία καρφωτά σκουλαρίκια",
    "category": 194
@@ -126,7 +126,7 @@
    "id": "4376292392995",
    "variant": "31373022789667",
    "position": 1,
-   "price": "62.00 EUR",
+   "price": "69.00 EUR",
    "availability": "in stock",
    "type": "Γυναικεία δαχτυλίδια",
    "category": 200
@@ -153,7 +153,7 @@
    "id": "4376317689891",
    "variant": "31373259571235",
    "position": 1,
-   "price": "51.00 EUR",
+   "price": "71.00 EUR",
    "availability": "in stock",
    "type": "Γυναικεία μενταγιόν",
    "category": 192
@@ -207,7 +207,7 @@
    "id": "4376342528035",
    "variant": "31373500842019",
    "position": 1,
-   "price": "59.00 EUR",
+   "price": "79.00 EUR",
    "availability": "in stock",
    "type": "Καρφίτσες",
    "category": 197
@@ -225,7 +225,7 @@
    "id": "4376371560483",
    "variant": "31373759414307",
    "position": 1,
-   "price": "42.00 EUR",
+   "price": "49.00 EUR",
    "availability": "in stock",
    "type": "Ανδρικά σκουλαρίκια κρίκοι",
    "category": 194
@@ -234,7 +234,7 @@
    "id": "4376373428259",
    "variant": "31373777567779",
    "position": 1,
-   "price": "42.00 EUR",
+   "price": "49.00 EUR",
    "availability": "in stock",
    "type": "Ανδρικά σκουλαρίκια κρίκοι",
    "category": 194
@@ -270,7 +270,7 @@
    "id": "4376444436515",
    "variant": "31374348189731",
    "position": 1,
-   "price": "39.00 EUR",
+   "price": "49.00 EUR",
    "availability": "in stock",
    "type": "Ανδρικά καρφωτά σκουλαρίκια",
    "category": 194
@@ -423,7 +423,7 @@
    "id": "9756119433550",
    "variant": "49348554522958",
    "position": 1,
-   "price": "149.00 EUR",
+   "price": "139.00 EUR",
    "availability": "in stock",
    "type": "Γυναικεία βραχιόλια",
    "category": 191

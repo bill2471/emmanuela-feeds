@@ -229,7 +229,40 @@ function getGlamiCategory(productType) {
 // COLOR MAPPING (Greek variant names → Greek color for GLAMI)
 // ============================================
 
-const COLOR_MAP_GREEK = {
+// v3.3 (23/12/2026): ο χάρτης του BestPrice αυτούσιος, με την ίδια σειρά (59 λέξεις· ο παλιός είχε 39, όλες μέσα με ίδια τιμή).
+const COLOR_MAP_GREEK_V33 = {
+  'ασημένιο': 'ασημί', 'ασημένια': 'ασημί', 'ασημένιος': 'ασημί', 'ασημί': 'ασημί',
+  'επιχρυσωμένο': 'χρυσό', 'επιχρυσωμένα': 'χρυσό', 'επιχρυσωμένος': 'χρυσό',
+  'επιχρυσωμένη': 'χρυσό', 'επιχυσωμένο': 'χρυσό',
+  // v2.2 — ΣΥΜΜΕΤΡΙΑ ΓΕΝΟΥΣ/ΑΡΙΘΜΟΥ. Ο χάρτης είχε 4 μορφές για το «μαύρ-» και μόνο 2 για το
+  // «χρυσ-» ⇒ το «Χρυσά με μαύρο σύρμα» έπεφτε στο τελικό fallback και έβγαινε αυτούσιο.
+  // Ίδια κλάση με το ασύμμετρο FILENAME_COLOR_PATTERNS του Skroutz (29/07).
+  'χρυσό': 'χρυσό', 'χρυσός': 'χρυσό', 'χρυσά': 'χρυσό', 'χρυσή': 'χρυσό',
+  'χρυσές': 'χρυσό', 'χρυσοί': 'χρυσό',
+  'μαύρη': 'μαύρο', 'μαύρες': 'μαύρο', 'μαύροι': 'μαύρο',
+  'ασημένιες': 'ασημί', 'ασημένιοι': 'ασημί',
+  'επιχρυσωμένες': 'χρυσό', 'επιχρυσωμένοι': 'χρυσό',
+  'οξειδωμένη': 'γκρι', 'οξειδωμένες': 'γκρι', 'οξειδωμένος': 'γκρι', 'οξειδωμένοι': 'γκρι',
+  'λευκή': 'λευκό', 'λευκές': 'λευκό', 'λευκός': 'λευκό', 'λευκοί': 'λευκό',
+  'μαύρο': 'μαύρο', 'μαύρα': 'μαύρο', 'μαύρος': 'μαύρο', 'μαύρο ανθρακί': 'μαύρο',
+  'οξειδωμένο': 'γκρι', 'οξειδωμένα': 'γκρι', 'ανθρακί': 'γκρι',
+  // v2.2.1 (04/08/2026) — Η ΤΕΛΕΥΤΑΙΑ ΑΣΥΜΜΕΤΡΙΑ ΤΟΥ v2.2. Ο χάρτης είχε 'μαύρο ανθρακί'
+  // (ενικός) αλλά όχι τον πληθυντικό ⇒ με τον κανόνα «μεγαλύτερο κλειδί πρώτα», το
+  // «Μαύρα Ανθρακί» έπεφτε στο 'ανθρακί' (7 χαρ, νικά το 'μαύρα' 5 χαρ) και έβγαινε ΓΚΡΙ,
+  // ενώ ο ΙΔΙΟΣ ο τίτλος του προϊόντος έλεγε «μαύρα». A/B με τον πραγματικό generator:
+  // 1179 → 1181, 0 χαμένες, 0 τίτλοι, 0 τιμές, 6→6 διακριτές τιμές <color>.
+  'μαύρα ανθρακί': 'μαύρο',
+  'ροζ': 'ροζ', 'ροζ επιχρυσωμένο': 'ροζ', 'ροζ επιχρυσωμένα': 'ροζ', 'ροζ χρυσό': 'ροζ',
+  'λευκό': 'λευκό', 'λευκά': 'λευκό',
+  'μπλε': 'μπλε', 'πράσινο': 'πράσινο', 'πράσινα': 'πράσινο',
+  'κόκκινο': 'κόκκινο', 'κόκκινα': 'κόκκινο', 'μπορντό': 'μπορντό',
+  'μωβ': 'μωβ', 'τιρκουάζ': 'τιρκουάζ', 'σομόν': 'σομόν',
+  'πολύχρωμο': 'πολύχρωμο', 'πολύχρωμα': 'πολύχρωμο', 'πολύχρωμο σετ': 'πολύχρωμο',
+  'silver': 'ασημί', 'gold': 'χρυσό', 'black': 'μαύρο',
+};
+
+// Ο χάρτης ως τη v3.2. Χρησιμοποιείται μόνο με GLAMI_OLD_COLOUR=1.
+const COLOR_MAP_GREEK_OLD = {
   'ασημένιο': 'ασημί',
   'ασημένια': 'ασημί',
   'ασημένιος': 'ασημί',
@@ -271,7 +304,37 @@ const COLOR_MAP_GREEK = {
   'black': 'μαύρο',
 };
 
+const GLAMI_OLD_COLOUR = process.env.GLAMI_OLD_COLOUR === '1';
+const COLOR_MAP_GREEK = GLAMI_OLD_COLOUR ? COLOR_MAP_GREEK_OLD : COLOR_MAP_GREEK_V33;
+
+// Επιλογές που με τη v3.3 θα έβγαιναν σε δική τους καταχώρηση χωρίς δική τους φωτογραφία, με φωτογραφία άλλου χρώματος.
+// Δεν βγαίνουν ώσπου να αποκτήσουν: μόλις μπει φωτογραφία στην παραλλαγή, εμφανίζονται μόνες τους.
+const GLAMI_WAIT_PHOTO = { '3-daxtylidia-set-fidi': ['Ροζ επιχρυσωμένα με μαύρο'] };
+function waitsForOwnPhoto(handle, raws, variants) {
+  const w = GLAMI_WAIT_PHOTO[handle];
+  return !!(!GLAMI_OLD_COLOUR && Array.isArray(w) && raws.length && raws.every(r => w.includes(r)) && !variants.some(v => v.image_id));
+}
+
+// v3.3 (23/12/2026) — ΣΥΝΘΕΤΕΣ ΑΠΟΧΡΩΣΕΙΣ, όπως το BestPrice v2.2 (03/08/2026): χρώμα του ΚΟΣΜΗΜΑΤΟΣ είναι ό,τι γράφει
+// πριν από το « με » (μετά έρχεται σύρμα/δέσιμο/πέτρα), και το μακρύτερο κλειδί νικά («ροζ επιχρυσωμένο» πριν από
+// «επιχρυσωμένο»). Ως τώρα το «Μαύρο με χρυσό σύρμα» έβγαινε χρυσό και κάθε τιμή > 25 χαρακτήρων γινόταν ασημί.
+// Επιστροφή στην παλιά ανάγνωση: GLAMI_OLD_COLOUR=1. ⚠ Όχι αφού γραφτεί η μετονομασία «Χρυσό» → «Επιχρυσωμένο»:
+// η παλιά ανάγνωση χάνει τότε 4 καταχωρήσεις.
 function getGreekColor(variantColorRaw) {
+  if (GLAMI_OLD_COLOUR) return getGreekColorOld(variantColorRaw);
+  if (!variantColorRaw) return null;
+  if (/\d/.test(variantColorRaw)) return null;
+  const rawHead = variantColorRaw.trim().split(/\s+με\s+/)[0].trim() || variantColorRaw.trim();
+  const normalized = rawHead.toLowerCase();
+  if (normalized.length > 25) return null;
+  if (COLOR_MAP_GREEK[normalized]) return COLOR_MAP_GREEK[normalized];
+  for (const key of Object.keys(COLOR_MAP_GREEK).sort((a, b) => b.length - a.length)) {
+    if (normalized.includes(key)) return COLOR_MAP_GREEK[key];
+  }
+  return rawHead;
+}
+
+function getGreekColorOld(variantColorRaw) {
   if (!variantColorRaw) return null;
   const normalized = variantColorRaw.toLowerCase().trim();
   // Skip values that contain digits (e.g. "3 mehrfarbige manschetten", "2 gold + 1 silber")
@@ -752,6 +815,7 @@ function generateGlamiFeed(products) {
       const repVariant = group.representativeVariant;
       const _peRaws = photoExclRaws(group.variants);
       if (isDroppedEntry(product.handle, _peRaws)) { stats.photoExclDropped = (stats.photoExclDropped || 0) + 1; return; }
+      if (waitsForOwnPhoto(product.handle, _peRaws, group.variants)) { stats.waitPhoto = (stats.waitPhoto || 0) + 1; return; }
       stats.feedEntries++;
 
       // Stats

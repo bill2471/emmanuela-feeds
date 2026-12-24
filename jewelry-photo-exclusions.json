@@ -423,6 +423,12 @@
     "skoylariki-cuff-toxwto-apo-ashmi-925-kosmhmata-emmanuela-647583.jpg",
     "skoylariki-cuff-toxwto-apo-ashmi-925-kosmhmata-emmanuela-425625.jpg"
    ],
+   "Ροζ Επιχρυσωμένο": [
+    "skoylariki-cuff-toxwto-apo-ashmi-925-kosmhmata-emmanuela-399875.jpg",
+    "skoylariki-cuff-toxwto-apo-ashmi-925-kosmhmata-emmanuela-723725.jpg",
+    "skoylariki-cuff-toxwto-apo-ashmi-925-kosmhmata-emmanuela-647583.jpg",
+    "skoylariki-cuff-toxwto-apo-ashmi-925-kosmhmata-emmanuela-425625.jpg"
+   ],
    "Επιχρυσωμένο": [
     "epixryswmeno-skoylariki-cuff-toxwto-apo-ashmi-925-kosmhmata-emmanuela-516557.jpg"
    ]
@@ -623,10 +629,18 @@
    "Ασημένιο με χρυσό σύρμα": [
     "ashmenio-me-ashmenio-syrma-karfwta-skoylarikia-stayroi-apo-ashmi-925-kosmhmata-emmanuela-335087.jpg"
    ],
+   "Ασημένιο με επιχρυσωμένο σύρμα": [
+    "ashmenio-me-ashmenio-syrma-karfwta-skoylarikia-stayroi-apo-ashmi-925-kosmhmata-emmanuela-335087.jpg"
+   ],
    "Ασημένιο με ασημένιο σύρμα": [
     "ashmenio-me-ashmenio-syrma-karfwta-skoylarikia-stayroi-apo-ashmi-925-kosmhmata-emmanuela-335087.jpg"
    ],
    "Ροζ χρυσό με ροζ χρυσό σύρμα": [
+    "roz-xryso-me-roz-xryso-syrma-karfwta-skoylarikia-stayroi-apo-ashmi-925-kosmhmata-emmanuela-757262.jpg",
+    "roz-xryso-me-roz-xryso-syrma-karfwta-skoylarikia-stayroi-apo-ashmi-925-kosmhmata-emmanuela-729418.jpg",
+    "roz-xryso-me-roz-xryso-syrma-karfwta-skoylarikia-stayroi-apo-ashmi-925-kosmhmata-emmanuela-591945.jpg"
+   ],
+   "Ροζ επιχρυσωμένο με ροζ επιχρυσωμένο σύρμα": [
     "roz-xryso-me-roz-xryso-syrma-karfwta-skoylarikia-stayroi-apo-ashmi-925-kosmhmata-emmanuela-757262.jpg",
     "roz-xryso-me-roz-xryso-syrma-karfwta-skoylarikia-stayroi-apo-ashmi-925-kosmhmata-emmanuela-729418.jpg",
     "roz-xryso-me-roz-xryso-syrma-karfwta-skoylarikia-stayroi-apo-ashmi-925-kosmhmata-emmanuela-591945.jpg"
@@ -721,7 +735,15 @@
     "epixryswmena-me-xryso-syrma-skoylarikia-stayroi-se-krikoys-apo-ashmi-925-kosmhmata-emmanuela-952009.jpg",
     "epixryswmena-me-xryso-syrma-skoylarikia-stayroi-se-krikoys-apo-ashmi-925-kosmhmata-emmanuela-742687.jpg"
    ],
+   "Επιχρυσωμένα με επιχρυσωμένο σύρμα": [
+    "epixryswmena-me-xryso-syrma-skoylarikia-stayroi-se-krikoys-apo-ashmi-925-kosmhmata-emmanuela-952009.jpg",
+    "epixryswmena-me-xryso-syrma-skoylarikia-stayroi-se-krikoys-apo-ashmi-925-kosmhmata-emmanuela-742687.jpg"
+   ],
    "Χρυσά με μαύρο σύρμα": [
+    "epixryswmena-me-xryso-syrma-skoylarikia-stayroi-se-krikoys-apo-ashmi-925-kosmhmata-emmanuela-952009.jpg",
+    "epixryswmena-me-xryso-syrma-skoylarikia-stayroi-se-krikoys-apo-ashmi-925-kosmhmata-emmanuela-742687.jpg"
+   ],
+   "Επιχρυσωμένα με μαύρο σύρμα": [
     "epixryswmena-me-xryso-syrma-skoylarikia-stayroi-se-krikoys-apo-ashmi-925-kosmhmata-emmanuela-952009.jpg",
     "epixryswmena-me-xryso-syrma-skoylarikia-stayroi-se-krikoys-apo-ashmi-925-kosmhmata-emmanuela-742687.jpg"
    ],
@@ -1471,6 +1493,9 @@
    "Χρυσό": [
     "mayro-anthraki-kremasto-kolie-alysida-apo-ashmi-925-kosmhmata-emmanuela-425631.jpg"
    ],
+   "Επιχρυσωμένο": [
+    "mayro-anthraki-kremasto-kolie-alysida-apo-ashmi-925-kosmhmata-emmanuela-425631.jpg"
+   ],
    "Μαύρο": [
     "epixryswmeno-kremasto-kolie-alysida-apo-ashmi-925-kosmhmata-emmanuela-150401.jpg",
     "epixryswmeno-kremasto-kolie-alysida-apo-ashmi-925-kosmhmata-emmanuela-981320.jpg"
@@ -1492,5 +1517,41 @@
    "image": "epixryswmeno-daxtylidi-rombos-apo-ashmi-925-kosmhmata-emmanuela-225775.jpg",
    "why": "Νέα καταχώρηση 2127X (μετά τη διόρθωση ανάθεσης 14/09) πήρε ως επιπλέον τη φωτογραφία μοντέλου με ΧΡΥΣΑ δαχτυλίδια· ίδια εικόνα κρίθηκε ήδη λάθος για το Ασημένιο (R649 p2). Οπτικά επαληθευμένο."
   }
- ]
+ ],
+ "renamedValues": {
+  "date": "2026-12-23",
+  "why": "«Χρυσό» → «Επιχρυσωμένο» στις επιλογές του e-shop: ίδιες φωτογραφίες και με τα δύο ονόματα, ώστε η μετονομασία να μη φέρνει πίσω φωτογραφίες άλλης απόχρωσης. Ο πίνακας μόνος του δεν αρκεί για το GLAMI: πρώτα ανεβαίνει και το glami-feed-gr.js v3.3, μετά γίνεται η μετονομασία. Τα παλιά ονόματα μπορούν να σβηστούν αφού γραφτεί η μετονομασία.",
+  "keys": [
+   {
+    "handle": "skoulariki-ear-cuff-toxoto",
+    "from": "Ροζ Χρυσό",
+    "to": "Ροζ Επιχρυσωμένο"
+   },
+   {
+    "handle": "karfota-skoularikia-stayroi",
+    "from": "Ασημένιο με χρυσό σύρμα",
+    "to": "Ασημένιο με επιχρυσωμένο σύρμα"
+   },
+   {
+    "handle": "karfota-skoularikia-stayroi",
+    "from": "Ροζ χρυσό με ροζ χρυσό σύρμα",
+    "to": "Ροζ επιχρυσωμένο με ροζ επιχρυσωμένο σύρμα"
+   },
+   {
+    "handle": "skoularikia-stayroi-krikous-mikra",
+    "from": "Επιχρυσωμένα με χρυσό σύρμα",
+    "to": "Επιχρυσωμένα με επιχρυσωμένο σύρμα"
+   },
+   {
+    "handle": "skoularikia-stayroi-krikous-mikra",
+    "from": "Χρυσά με μαύρο σύρμα",
+    "to": "Επιχρυσωμένα με μαύρο σύρμα"
+   },
+   {
+    "handle": "kremasto-kolie-alysida",
+    "from": "Χρυσό",
+    "to": "Επιχρυσωμένο"
+   }
+  ]
+ }
 }

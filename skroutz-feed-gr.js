@@ -505,6 +505,20 @@ function isSingleVariant(variant) {
   );
 }
 
+// v5.0 (2026-12-23) «pairout»: ένα ζευγάρι ΔΕΝ γίνεται καταχώρηση όταν το ίδιο προϊόν πουλά και μονά, είτε το μονό λέγεται
+// «Μονό» είτε είναι πλευρά (αριστερό/δεξί). Ως σήμερα τα ζευγάρια των αριστερό/δεξί έμεναν έξω ΜΟΝΟ επειδή δεν είχαν sku·
+// μόλις πάρουν (112 κωδικοί, S132) θα έβγαιναν 32 νέες καταχωρήσεις σε 11 προϊόντα χωρίς τη λέξη «ζευγάρι» στον τίτλο.
+// Σύγκριση ΟΛΟΚΛΗΡΗΣ τιμής (ποτέ «περιέχει»), χωρίς διάκριση τόνων/πεζών/τελικού σίγμα/αόρατων χαρακτήρων/πολλών κενών:
+// «Ζευγαρωτό σχέδιο» και «Ζευγάρι τρίγωνα» (1317M-1319M, πουλούν μόνο ζευγάρια) ΔΕΝ πιάνονται.
+// ⚠ ΕΚΚΡΕΜΕΙ ΑΠΟΦΑΣΗ ΙΔΙΟΚΤΗΤΡΙΑΣ: «Ένα ζευγάρι» (1365M) μένει στο feed όπως σήμερα (δική του καταχώρηση με «Ζευγάρι» στον
+// τίτλο, στάδιο-2, 10/08). Αν αποφασιστεί να βγει: πρόσθεσε 'ένα ζευγάρι' στο PAIROUT_PAIRS. Kill-switch: SKROUTZ_NO_PAIROUT=1.
+const _optNorm = s => String(s || '').normalize('NFD').replace(/[\u0300-\u036f\u00ad\u200b-\u200d\u2060\ufeff]/g, '')
+  .toLowerCase().replace(/ς/g, 'σ').replace(/\s+/g, ' ').trim();
+const PAIROUT_PAIRS = new Set([...PAIR_VALUES, 'ζευγάρι με έκπτωση'].map(_optNorm));
+const PAIROUT_SINGLES = new Set([...SINGLE_VALUES, 'αριστερό', 'δεξί', 'αριστερά', 'δεξιά', 'left', 'right',
+  'μονό αριστερό', 'μονό δεξί', 'μονό για το αριστερό αφτί', 'μονό για το δεξί αφτί'].map(_optNorm));
+const _hasOption = (variant, set) => (variant.selectedOptions || []).some(o => set.has(_optNorm(o.value)));
+
 // ============================================
 // v3.0: FILENAME → COLOR MAPPING
 // ============================================
@@ -1127,6 +1141,16 @@ function generateSkroutzFeed(products) {
     const hasSingleOption = variants.some(isSingleVariant);
     const hasPairOption = variants.some(isPairVariant);
     const excludePairs = hasSingleOption && hasPairOption;
+    // v5.0 «pairout»: όλες οι αποφάσεις (split πλευρών, πλήθος χρωμάτων/MPN, εικόνες) παίρνονται ΟΠΩΣ ΠΡΙΝ, σαν να μην υπήρχε ο
+    // δικός του κωδικός του ζευγαριού· το ζευγάρι αφαιρείται ΜΟΝΟ ως πωλούμενο είδος, στο τέλος. Κωδικός ΚΟΙΝΟΣ με μονό (8050:
+    // ζευγάρι με το sku του δεξιού) μετράει όπως πριν, αλλιώς ανοίγει split και βγαίνουν 3 νέες καταχωρήσεις.
+    const _pairOut = process.env.SKROUTZ_NO_PAIROUT !== '1' && variants.some(v => _hasOption(v, PAIROUT_SINGLES));
+    const _isPairOut = v => _pairOut && _hasOption(v, PAIROUT_PAIRS);
+    const _singleSkus = new Set(variants.filter(v => !_isPairOut(v)).map(v => (v.sku || '').trim()));
+    const _sideSku = v => {
+      const s = (v.sku || '').trim();
+      return _isPairOut(v) && !_singleSkus.has(s) ? '' : s;
+    };
 
     // v3.7 (2026-08-06): SIDE SPLIT — left/right ear as SEPARATE entries.
     // Reported by Emmanouela; measured on the 06/08 feed: 21 titles already say «δεξί» and
@@ -1167,7 +1191,7 @@ function generateSkroutzFeed(products) {
         // μπλοκάρουν τον διαχωρισμό των δύο πλευρών που ΕΧΟΥΝ ξεχωριστούς κωδικούς.
         const _skusOf = val => new Set(
           _eligible.filter(v => _valOf(v) === val)
-            .map(v => (v.sku || '').trim()).filter(Boolean));
+            .map(_sideSku).filter(Boolean));                   // v5.0: ο δικός του κωδικός ζευγαριού δεν μετρά
         const _withSku0 = _vals.filter(val => _skusOf(val).size > 0);
         // ΠΥΛΗ PYLON (στάδιο-2Α): στον psize άξονα, τιμή με SKU που περιέχει ΚΕΝΟ = πακέτο
         // δύο κωδικών («LU288pe LU325pe»). Παραγγελία του θα έφτανε στο Pylon ως άγνωστο
@@ -1193,7 +1217,7 @@ function generateSkroutzFeed(products) {
         // 04/08). Σήμερα ούτως ή άλλως δεν είναι ξεχωριστά αγοράσιμες — απλώς φούσκωναν το
         // άθροισμα της ομάδας. Ίδια φιλοσοφία με το υπάρχον excludePairs.
         _sideValuesWithSku = new Set(_withSku);
-        const _first = _eligible.find(v => _sideValuesWithSku.has(_valOf(v)));
+        const _first = _eligible.find(v => _sideValuesWithSku.has(_valOf(v)) && !_isPairOut(v));
         _sidePrimary = _first ? _valOf(_first) : null;         // η πλευρά που εκπέμπεται ΣΗΜΕΡΑ
         break;
       }
@@ -1336,6 +1360,18 @@ function generateSkroutzFeed(products) {
     // Το MPN των ζωντανών εξαρτάται από αυτό (entryCount>1 ⇒ επίθεμα χρώματος)· αν το
     // μετρούσαμε ΜΕΤΑ, ένα φάντασμα θα ΜΕΤΟΝΟΜΑΖΕ ζωντανή καταχώρηση = soft reset στο Skroutz.
     const _liveEntryCount = new Set(Object.values(entryGroups).map(g => g.oldKey || '')).size;
+    // v5.0 «pairout»: ΜΕΤΑ το κλείδωμα του πλήθους (καμία ζωντανή καταχώρηση δεν αλλάζει MPN) και ΧΩΡΙΣ να χαθούν οι εικόνες του
+    // ζευγαριού. Ομάδα με μονά: αντιπρόσωπος = μονό. Ομάδα ΜΟΝΟ με ζευγάρια: δεν εκπέμπεται, δανείζει όρια/εικόνες, και τα
+    // εξαντλημένα μονά του χρώματος βγαίνουν με quantity 0 αντί να πουληθεί το ζευγάρι στη θέση τους.
+    if (_pairOut) {
+      for (const [_gk, _gg] of Object.entries(entryGroups)) {
+        const _i = _gg.variants.findIndex(v => !_isPairOut(v));
+        if (_i > 0) _gg.variants.push(..._gg.variants.splice(0, _i));
+        if (_i !== -1) continue;
+        delete entryGroups[_gk];
+        entryGroups[`${_gk}|pairout`] = { ..._gg, pairOnly: true };
+      }
+    }
     for (const [_gk, _gg] of Object.entries(_oosGroups)) {
       if (entryGroups[_gk]) continue;              // η ομάδα ζει ⇒ το εξαντλημένο αγνοείται
       entryGroups[_gk] = _gg;
@@ -1406,6 +1442,7 @@ function generateSkroutzFeed(products) {
 
     // Create 1 entry per group (color × second option)
     for (const [groupKey, group] of Object.entries(entryGroups)) {
+      if (group.pairOnly) continue;                            // v5.0 «pairout»
       const { color, variants: groupVariants, lengthRaw, lengthParsed, sideRaw, oldKey } = group;
       const repVariant = groupVariants[0];
 

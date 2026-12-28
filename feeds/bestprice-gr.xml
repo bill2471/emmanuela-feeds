@@ -1,12 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <store>
-  <date>2026-12-25 11:22</date>
+  <date>2026-12-28 11:48</date>
   <products>
     <product>
       <productId>31372692389923</productId>
       <title><![CDATA[Σετ από 3 σκουλαρίκια ανδρικά ear cuff κρίκοι χειροποίητα από ασήμι 925]]></title>
       <productURL>https://emmanuela.gr/products/3-andrika-skoularikia-krikoi</productURL>
       <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/products/3-mehrfarbige-manschetten-set-apo-3-andrika-skoylarikia-cuff-krikoi-apo-ashmi-925-kosmhmata-emmanuela-315930.jpg?v=1738204455</imageURL>
+      <imagesURL>
+        <img1>https://cdn.shopify.com/s/files/1/0277/0183/7859/products/3-mehrfarbige-manschetten-set-apo-3-andrika-skoylarikia-cuff-krikoi-apo-ashmi-925-kosmhmata-emmanuela-315930.jpg?v=1738204455</img1>
+        <img2>https://cdn.shopify.com/s/files/1/0277/0183/7859/products/3-mehrfarbige-manschetten-set-apo-3-andrika-skoylarikia-cuff-krikoi-apo-ashmi-925-kosmhmata-emmanuela-696258.jpg?v=1738204455</img2>
+        <img3>https://cdn.shopify.com/s/files/1/0277/0183/7859/products/3-mehrfarbige-manschetten-set-apo-3-andrika-skoylarikia-cuff-krikoi-apo-ashmi-925-kosmhmata-emmanuela-147312.jpg?v=1738204455</img3>
+        <img4>https://cdn.shopify.com/s/files/1/0277/0183/7859/products/3-mehrfarbige-manschetten-set-apo-3-andrika-skoylarikia-cuff-krikoi-apo-ashmi-925-kosmhmata-emmanuela-335467.jpg?v=1738204455</img4>
+        <img5>https://cdn.shopify.com/s/files/1/0277/0183/7859/products/3-mehrfarbige-manschetten-set-apo-3-andrika-skoylarikia-cuff-krikoi-apo-ashmi-925-kosmhmata-emmanuela-139228.jpg?v=1738204455</img5>
+      </imagesURL>
       <price>49.00</price>
       <category_path>Κοσμήματα-&gt;Σκουλαρίκια-&gt;Ανδρικά σκουλαρίκια</category_path>
       <availability>Παράδοση σε 1-3 ημέρες</availability>
@@ -85,7 +92,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54857572057422</MPN>
+      <MPN>8023MSP</MPN>
       <color>ασημί</color>
       <weight>2</weight>
       <shipping>0</shipping>
@@ -115,7 +122,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54857572090190</MPN>
+      <MPN>8023MGP</MPN>
       <color>χρυσό</color>
       <weight>2</weight>
       <shipping>0</shipping>
@@ -145,7 +152,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54857572122958</MPN>
+      <MPN>8023MXP</MPN>
       <color>μαύρο</color>
       <weight>2</weight>
       <shipping>0</shipping>
@@ -516,7 +523,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54842313834830</MPN>
+      <MPN>8039RP</MPN>
       <color>ροζ</color>
       <weight>1</weight>
       <shipping>0</shipping>
@@ -546,7 +553,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54842313867598</MPN>
+      <MPN>8039SP</MPN>
       <color>ασημί</color>
       <weight>1</weight>
       <shipping>0</shipping>
@@ -576,7 +583,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54842313900366</MPN>
+      <MPN>8039GP</MPN>
       <color>χρυσό</color>
       <weight>1</weight>
       <shipping>0</shipping>
@@ -1098,6 +1105,21 @@
       <shipping>0</shipping>
     </product>
     <product>
+      <productId>31372862423075</productId>
+      <title><![CDATA[Σκουλαρίκια κρίκοι πλεκτοί χειροποίητα από ροζ επιχρυσωμένο ασήμι 925]]></title>
+      <productURL>https://emmanuela.gr/products/skoularikia-krikoi-plektoi</productURL>
+      <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/ashmenia-skoylarikia-krikoi-plektoi-apo-ashmi-925-kosmhmata-emmanuela-977749.jpg?v=1730713433</imageURL>
+      <price>99.00</price>
+      <category_path>Κοσμήματα-&gt;Σκουλαρίκια-&gt;Γυναικεία σκουλαρίκια</category_path>
+      <availability>Παράδοση σε 1-3 ημέρες</availability>
+      <stock>Y</stock>
+      <brand>Emmanuela - handcrafted for you</brand>
+      <MPN>1260</MPN>
+      <color>ροζ</color>
+      <weight>3</weight>
+      <shipping>0</shipping>
+    </product>
+    <product>
       <productId>31372865798179</productId>
       <title><![CDATA[Σκουλαρίκια καρφωτά φύλλα με μαργαριτάρια χειροποίητα από επιχρυσωμένο ασήμι 925]]></title>
       <productURL>https://emmanuela.gr/products/karfota-skoularikia-fylla-margaritaria</productURL>
@@ -1563,7 +1585,7 @@
     </product>
     <product>
       <productId>31372921176099</productId>
-      <title><![CDATA[Σκουλαρίκια με ψηφίδες από κεχριμπάρι χειροποίητα από ασήμι 925]]></title>
+      <title><![CDATA[Σκουλαρίκια με ψηφίδες από κεχριμπάρι χειροποίητα από επιχρυσωμένο ασήμι 925]]></title>
       <productURL>https://emmanuela.gr/products/kremasta-skoularikia-psifides-kexrimpari</productURL>
       <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/71yR6WzaJqL._SL1500.jpg?v=1764842265</imageURL>
       <price>119.00</price>
@@ -1572,13 +1594,13 @@
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
       <MPN>1286</MPN>
-      <color>ασημί</color>
+      <color>χρυσό</color>
       <weight>5</weight>
       <shipping>0</shipping>
     </product>
     <product>
       <productId>31372928319523</productId>
-      <title><![CDATA[Σκουλαρίκια κρεμαστά με παζλ από κεχριμπάρι χειροποίητα από ασήμι 925]]></title>
+      <title><![CDATA[Σκουλαρίκια κρεμαστά με παζλ από κεχριμπάρι χειροποίητα από επιχρυσωμένο ασήμι 925]]></title>
       <productURL>https://emmanuela.gr/products/kremasta-skoularikia-pazl-kexrimpari</productURL>
       <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/kremasta-skoylarikia-me-pazl-apo-kexrimpari-apo-ashmi-925-kosmhmata-emmanuela-111435.jpg?v=1730713202</imageURL>
       <price>89.00</price>
@@ -1587,7 +1609,7 @@
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
       <MPN>1284</MPN>
-      <color>ασημί</color>
+      <color>χρυσό</color>
       <weight>5</weight>
       <shipping>0</shipping>
     </product>
@@ -2247,6 +2269,21 @@
       <shipping>0</shipping>
     </product>
     <product>
+      <productId>31373129056291</productId>
+      <title><![CDATA[Σκουλαρίκια ανόμοια κρεμαστά αστέρι φεγγάρι χειροποίητα από επιχρυσωμένο ασήμι 925]]></title>
+      <productURL>https://emmanuela.gr/products/kremasta-skoularikia-asteri-feggari</productURL>
+      <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/kremasta-skoularikia-asteri-feggari-epixrysomena-kosmimata-emmanuela.jpg?v=1798457910</imageURL>
+      <price>89.00</price>
+      <category_path>Κοσμήματα-&gt;Σκουλαρίκια-&gt;Γυναικεία σκουλαρίκια</category_path>
+      <availability>Παράδοση σε 1-3 ημέρες</availability>
+      <stock>Y</stock>
+      <brand>Emmanuela - handcrafted for you</brand>
+      <MPN>1028</MPN>
+      <color>χρυσό</color>
+      <weight>5</weight>
+      <shipping>0</shipping>
+    </product>
+    <product>
       <productId>31373129777187</productId>
       <title><![CDATA[Δαχτυλίδι πεταλούδα χειροποίητο από ασήμι 925]]></title>
       <productURL>https://emmanuela.gr/products/daxtylidi-petalouda</productURL>
@@ -2479,6 +2516,49 @@
       <MPN>2030</MPN>
       <color>ασημί</color>
       <size>48,49,50,51,52,53,54,55,56,57,58,59,60,61,Ανοιχτή γάμπα</size>
+      <weight>4</weight>
+      <shipping>0</shipping>
+    </product>
+    <product>
+      <productId>31373216088099</productId>
+      <title><![CDATA[Δαχτυλίδι λουλούδι παπαρούνα χειροποίητο από ασήμι 925]]></title>
+      <productURL>https://emmanuela.gr/products/daxtylidi-kokkini-paparouna</productURL>
+      <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/2028H.jpg?v=1767373702</imageURL>
+      <imagesURL>
+        <img1>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/2028H.jpg?v=1767373702</img1>
+        <img2>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/mikro-kanoniko-megethos-daktyloy-51-ews-54-daxtylidi-loyloydi-paparoyna-apo-ashmi-925-kosmhmata-emmanuela-474577.jpg?v=1767373707</img2>
+      </imagesURL>
+      <price>79.00</price>
+      <category_path>Κοσμήματα-&gt;Δαχτυλίδια-&gt;Γυναικεία δαχτυλίδια</category_path>
+      <availability>Παράδοση σε 1-3 ημέρες</availability>
+      <stock>Y</stock>
+      <brand>Emmanuela - handcrafted for you</brand>
+      <MPN>2028</MPN>
+      <color>ασημί</color>
+      <size>Μικρό: κανονικό μέγεθος δακτύλου 51 έως 54,Μεσαίο: κανονικό μέγεθος δακτύλου 55 έως 58,Μεγάλο: κανονικό μέγεθος δακτύλου 60 έως 63</size>
+      <weight>4</weight>
+      <shipping>0</shipping>
+    </product>
+    <product>
+      <productId>31373216120867</productId>
+      <title><![CDATA[Δαχτυλίδι λουλούδι παπαρούνα χειροποίητο από επιχρυσωμένο ασήμι 925]]></title>
+      <productURL>https://emmanuela.gr/products/daxtylidi-kokkini-paparouna</productURL>
+      <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/61keZhEgaNL._SL1500.jpg?v=1767373711</imageURL>
+      <imagesURL>
+        <img1>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/61keZhEgaNL._SL1500.jpg?v=1767373711</img1>
+        <img2>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/mikro-kanoniko-megethos-daktyloy-51-ews-54-daxtylidi-loyloydi-paparoyna-apo-ashmi-925-kosmhmata-emmanuela-819126.jpg?v=1767373713</img2>
+        <img3>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/mikro-kanoniko-megethos-daktyloy-51-ews-54-daxtylidi-loyloydi-paparoyna-apo-ashmi-925-kosmhmata-emmanuela-883469.jpg?v=1767373717</img3>
+        <img4>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/mikro-kanoniko-megethos-daktyloy-51-ews-54-daxtylidi-loyloydi-paparoyna-apo-ashmi-925-kosmhmata-emmanuela-754486.jpg?v=1767373722</img4>
+        <img5>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/mikro-kanoniko-megethos-daktyloy-51-ews-54-daxtylidi-loyloydi-paparoyna-apo-ashmi-925-kosmhmata-emmanuela-645453.jpg?v=1767373724</img5>
+      </imagesURL>
+      <price>79.00</price>
+      <category_path>Κοσμήματα-&gt;Δαχτυλίδια-&gt;Γυναικεία δαχτυλίδια</category_path>
+      <availability>Παράδοση σε 1-3 ημέρες</availability>
+      <stock>Y</stock>
+      <brand>Emmanuela - handcrafted for you</brand>
+      <MPN>2028</MPN>
+      <color>χρυσό</color>
+      <size>Μικρό: κανονικό μέγεθος δακτύλου 51 έως 54,Μεσαίο: κανονικό μέγεθος δακτύλου 55 έως 58,Μεγάλο: κανονικό μέγεθος δακτύλου 60 έως 63</size>
       <weight>4</weight>
       <shipping>0</shipping>
     </product>
@@ -3317,7 +3397,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54857525494094</MPN>
+      <MPN>8009SP</MPN>
       <color>ασημί</color>
       <weight>3</weight>
       <shipping>0</shipping>
@@ -3370,7 +3450,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54857525526862</MPN>
+      <MPN>8009GP</MPN>
       <color>χρυσό</color>
       <weight>3</weight>
       <shipping>0</shipping>
@@ -3415,7 +3495,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54857525559630</MPN>
+      <MPN>8009RP</MPN>
       <color>ροζ</color>
       <weight>3</weight>
       <shipping>0</shipping>
@@ -3499,7 +3579,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54857562194254</MPN>
+      <MPN>8014SP</MPN>
       <color>ασημί</color>
       <weight>2</weight>
       <shipping>0</shipping>
@@ -3544,7 +3624,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54857562227022</MPN>
+      <MPN>8014GP</MPN>
       <color>χρυσό</color>
       <weight>2</weight>
       <shipping>0</shipping>
@@ -3604,7 +3684,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54857562259790</MPN>
+      <MPN>8014RP</MPN>
       <color>ροζ</color>
       <weight>2</weight>
       <shipping>0</shipping>
@@ -3649,7 +3729,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54841881264462</MPN>
+      <MPN>8016SP</MPN>
       <color>ασημί</color>
       <weight>4</weight>
       <shipping>0</shipping>
@@ -3698,7 +3778,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54841881297230</MPN>
+      <MPN>8016GP</MPN>
       <color>χρυσό</color>
       <weight>4</weight>
       <shipping>0</shipping>
@@ -3743,7 +3823,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54841881329998</MPN>
+      <MPN>8016RP</MPN>
       <color>ροζ</color>
       <weight>4</weight>
       <shipping>0</shipping>
@@ -4070,7 +4150,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54842269466958</MPN>
+      <MPN>8024GP</MPN>
       <color>χρυσό</color>
       <weight>1</weight>
       <shipping>0</shipping>
@@ -4130,7 +4210,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54842269532494</MPN>
+      <MPN>8024RP</MPN>
       <color>ροζ</color>
       <weight>1</weight>
       <shipping>0</shipping>
@@ -4279,7 +4359,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54857564913998</MPN>
+      <MPN>8027XP</MPN>
       <color>μαύρο</color>
       <weight>2</weight>
       <shipping>0</shipping>
@@ -4339,7 +4419,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54857564815694</MPN>
+      <MPN>8027RP</MPN>
       <color>ροζ</color>
       <weight>2</weight>
       <shipping>0</shipping>
@@ -4396,7 +4476,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54857564848462</MPN>
+      <MPN>8027SP</MPN>
       <color>ασημί</color>
       <weight>2</weight>
       <shipping>0</shipping>
@@ -4441,7 +4521,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54857564881230</MPN>
+      <MPN>8027GP</MPN>
       <color>χρυσό</color>
       <weight>2</weight>
       <shipping>0</shipping>
@@ -4532,7 +4612,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54842448904526</MPN>
+      <MPN>8028SP</MPN>
       <color>ασημί</color>
       <weight>1</weight>
       <shipping>0</shipping>
@@ -4562,7 +4642,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54842448937294</MPN>
+      <MPN>8028GP</MPN>
       <color>χρυσό</color>
       <weight>1</weight>
       <shipping>0</shipping>
@@ -4592,7 +4672,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54842448970062</MPN>
+      <MPN>8028RP</MPN>
       <color>ροζ</color>
       <weight>1</weight>
       <shipping>0</shipping>
@@ -4750,7 +4830,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54857559802190</MPN>
+      <MPN>8030SP</MPN>
       <color>ασημί</color>
       <weight>4</weight>
       <shipping>0</shipping>
@@ -4795,7 +4875,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54857559834958</MPN>
+      <MPN>8030GP</MPN>
       <color>χρυσό</color>
       <weight>4</weight>
       <shipping>0</shipping>
@@ -4840,7 +4920,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54857559867726</MPN>
+      <MPN>8030RP</MPN>
       <color>ροζ</color>
       <weight>4</weight>
       <shipping>0</shipping>
@@ -4880,7 +4960,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54857381839182</MPN>
+      <MPN>8031SP</MPN>
       <color>ασημί</color>
       <weight>1</weight>
       <shipping>0</shipping>
@@ -4910,7 +4990,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54857381871950</MPN>
+      <MPN>8031GP</MPN>
       <color>χρυσό</color>
       <weight>1</weight>
       <shipping>0</shipping>
@@ -4940,7 +5020,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54857381904718</MPN>
+      <MPN>8031RP</MPN>
       <color>ροζ</color>
       <weight>1</weight>
       <shipping>0</shipping>
@@ -4999,7 +5079,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54857557934414</MPN>
+      <MPN>8033SP</MPN>
       <color>ασημί</color>
       <weight>1</weight>
       <shipping>0</shipping>
@@ -5037,7 +5117,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54857328591182</MPN>
+      <MPN>8034RP</MPN>
       <color>ροζ</color>
       <weight>2</weight>
       <shipping>0</shipping>
@@ -5067,7 +5147,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54857328623950</MPN>
+      <MPN>8034SP</MPN>
       <color>ασημί</color>
       <weight>2</weight>
       <shipping>0</shipping>
@@ -5097,7 +5177,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54857328656718</MPN>
+      <MPN>8034GP</MPN>
       <color>χρυσό</color>
       <weight>2</weight>
       <shipping>0</shipping>
@@ -5152,7 +5232,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54857044721998</MPN>
+      <MPN>8038RP</MPN>
       <color>ροζ</color>
       <weight>1</weight>
       <shipping>0</shipping>
@@ -5182,7 +5262,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54857044754766</MPN>
+      <MPN>8038SP</MPN>
       <color>ασημί</color>
       <weight>1</weight>
       <shipping>0</shipping>
@@ -5212,7 +5292,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54857044787534</MPN>
+      <MPN>8038GP</MPN>
       <color>χρυσό</color>
       <weight>1</weight>
       <shipping>0</shipping>
@@ -5252,7 +5332,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54857044558158</MPN>
+      <MPN>8041RP</MPN>
       <color>ροζ</color>
       <weight>1</weight>
       <shipping>0</shipping>
@@ -5282,7 +5362,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54857044590926</MPN>
+      <MPN>8041SP</MPN>
       <color>ασημί</color>
       <weight>1</weight>
       <shipping>0</shipping>
@@ -5312,7 +5392,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54857044623694</MPN>
+      <MPN>8041GP</MPN>
       <color>χρυσό</color>
       <weight>1</weight>
       <shipping>0</shipping>
@@ -5353,7 +5433,7 @@
     </product>
     <product>
       <productId>31373462536227</productId>
-      <title><![CDATA[Σκουλαρίκια jackets με λευκά μαργαριτάρια και μαύρο μαργαριτάρι χειροποίητα από επιχρυσωμένο ασήμι 925]]></title>
+      <title><![CDATA[Σκουλαρίκια jackets με μαργαριτάρια και μαύρο μαργαριτάρι χειροποίητα από επιχρυσωμένο ασήμι 925]]></title>
       <productURL>https://emmanuela.gr/products/skoularikia-ear-jackets-leyka-margaritaria</productURL>
       <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/epixryswmena-skoylarikia-jackets-me-leyka-margaritaria-apo-ashmi-925-kosmhmata-emmanuela-910038.jpg?v=1767371765</imageURL>
       <imagesURL>
@@ -5626,7 +5706,7 @@
     </product>
     <product>
       <productId>31373487570979</productId>
-      <title><![CDATA[Σκουλαρίκια jackets ακτίνες με τιρκουάζ χειροποίητα από επιχρυσωμένο ασήμι 925]]></title>
+      <title><![CDATA[Σκουλαρίκια jackets ακτίνες με τιρκουάζ χαουλίτη χειροποίητα από επιχρυσωμένο ασήμι 925]]></title>
       <productURL>https://emmanuela.gr/products/skoularikia-ear-jacket-aktines-tirkouaz</productURL>
       <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/epixryswmena-skoylarikia-jackets-aktines-me-tirkoyaz-apo-ashmi-925-kosmhmata-emmanuela-399894.jpg?v=1767371488</imageURL>
       <imagesURL>
@@ -5645,7 +5725,7 @@
     </product>
     <product>
       <productId>31373487603747</productId>
-      <title><![CDATA[Σκουλαρίκια jackets ακτίνες με τιρκουάζ χειροποίητα από ασήμι 925]]></title>
+      <title><![CDATA[Σκουλαρίκια jackets ακτίνες με τιρκουάζ χαουλίτη χειροποίητα από ασήμι 925]]></title>
       <productURL>https://emmanuela.gr/products/skoularikia-ear-jacket-aktines-tirkouaz</productURL>
       <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/ashmenia-skoylarikia-jackets-aktines-me-tirkoyaz-apo-ashmi-925-kosmhmata-emmanuela-549845.jpg?v=1767371500</imageURL>
       <price>79.00</price>
@@ -5740,7 +5820,7 @@
     </product>
     <product>
       <productId>31373498023971</productId>
-      <title><![CDATA[Καρφίτσα καρδιά χειροποίητη από ασήμι 925]]></title>
+      <title><![CDATA[Καρφίτσα καρδιά χειροποίητη από χαλκό]]></title>
       <productURL>https://emmanuela.gr/products/karfitsa-kardia</productURL>
       <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/karfitsa-kardia-apo-ashmi-925-kosmhmata-emmanuela-268574.jpg?v=1767371402</imageURL>
       <price>54.00</price>
@@ -5749,7 +5829,7 @@
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
       <MPN>6005</MPN>
-      <color>ασημί</color>
+      <color>χάλκινο</color>
       <weight>2</weight>
       <shipping>0</shipping>
     </product>
@@ -5995,14 +6075,31 @@
       <shipping>0</shipping>
     </product>
     <product>
+      <productId>31373514768419</productId>
+      <title><![CDATA[Σκουλαρίκια καρφωτά σταυροί χειροποίητα από οξειδωμένο ασήμι 925]]></title>
+      <productURL>https://emmanuela.gr/products/karfota-skoularikia-stayroi</productURL>
+      <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/roz-xryso-me-roz-xryso-syrma-karfwta-skoylarikia-stayroi-apo-ashmi-925-kosmhmata-emmanuela-349696.jpg?v=1767371178</imageURL>
+      <imagesURL>
+        <img1>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/roz-xryso-me-roz-xryso-syrma-karfwta-skoylarikia-stayroi-apo-ashmi-925-kosmhmata-emmanuela-349696.jpg?v=1767371178</img1>
+        <img2>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/roz-xryso-me-roz-xryso-syrma-karfwta-skoylarikia-stayroi-apo-ashmi-925-kosmhmata-emmanuela-729418.jpg?v=1767371181</img2>
+        <img3>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/roz-xryso-me-roz-xryso-syrma-karfwta-skoylarikia-stayroi-apo-ashmi-925-kosmhmata-emmanuela-591945.jpg?v=1767371187</img3>
+        <img4>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/karfota-skoularikia-stayroi-oxeidomeno-me-oxeidomeno-syrma-kosmimata-emmanuela.jpg?v=1798457856</img4>
+      </imagesURL>
+      <price>69.00</price>
+      <category_path>Κοσμήματα-&gt;Σκουλαρίκια-&gt;Γυναικεία σκουλαρίκια</category_path>
+      <availability>Παράδοση σε 1-3 ημέρες</availability>
+      <stock>Y</stock>
+      <brand>Emmanuela - handcrafted for you</brand>
+      <MPN>1312</MPN>
+      <color>γκρι</color>
+      <weight>1</weight>
+      <shipping>0</shipping>
+    </product>
+    <product>
       <productId>31373514932259</productId>
       <title><![CDATA[Σκουλαρίκια καρφωτά σταυροί χειροποίητα από ροζ επιχρυσωμένο ασήμι 925]]></title>
       <productURL>https://emmanuela.gr/products/karfota-skoularikia-stayroi</productURL>
       <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/roz-xryso-me-roz-xryso-syrma-karfwta-skoylarikia-stayroi-apo-ashmi-925-kosmhmata-emmanuela-274584.jpg?v=1767371164</imageURL>
-      <imagesURL>
-        <img1>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/roz-xryso-me-roz-xryso-syrma-karfwta-skoylarikia-stayroi-apo-ashmi-925-kosmhmata-emmanuela-274584.jpg?v=1767371164</img1>
-        <img2>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/roz-xryso-me-roz-xryso-syrma-karfwta-skoylarikia-stayroi-apo-ashmi-925-kosmhmata-emmanuela-349696.jpg?v=1767371178</img2>
-      </imagesURL>
       <price>69.00</price>
       <category_path>Κοσμήματα-&gt;Σκουλαρίκια-&gt;Γυναικεία σκουλαρίκια</category_path>
       <availability>Παράδοση σε 1-3 ημέρες</availability>
@@ -7267,6 +7364,10 @@
       <title><![CDATA[Μενταγιόν ανδρικό δόντι χειροποίητο από επιχρυσωμένο ασήμι 925]]></title>
       <productURL>https://emmanuela.gr/products/andriko-kremasto-donti-xryso</productURL>
       <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/texnoderma-50cm-kremasto-mentagion-donti-apo-ashmi-925-kosmhmata-emmanuela-922083.jpg?v=1767369751</imageURL>
+      <imagesURL>
+        <img1>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/texnoderma-50cm-kremasto-mentagion-donti-apo-ashmi-925-kosmhmata-emmanuela-922083.jpg?v=1767369751</img1>
+        <img2>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/texnoderma-50cm-kremasto-mentagion-donti-apo-ashmi-925-kosmhmata-emmanuela-355297.jpg?v=1767369758</img2>
+      </imagesURL>
       <price>64.00</price>
       <category_path>Κοσμήματα-&gt;Μενταγιόν-&gt;Ανδρικά μενταγιόν</category_path>
       <availability>Παράδοση σε 1-3 ημέρες</availability>
@@ -7274,6 +7375,28 @@
       <brand>Emmanuela - handcrafted for you</brand>
       <MPN>CIBI1877pe</MPN>
       <color>χρυσό</color>
+      <weight>5</weight>
+      <shipping>0</shipping>
+    </product>
+    <product>
+      <productId>31373729169443</productId>
+      <title><![CDATA[Μενταγιόν ανδρικό δόντι χειροποίητο από ασήμι 925]]></title>
+      <productURL>https://emmanuela.gr/products/andriko-kremasto-donti-xryso</productURL>
+      <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/texnoderma-50cm-kremasto-mentagion-donti-apo-ashmi-925-kosmhmata-emmanuela-184381.jpg?v=1767369763</imageURL>
+      <imagesURL>
+        <img1>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/texnoderma-50cm-kremasto-mentagion-donti-apo-ashmi-925-kosmhmata-emmanuela-184381.jpg?v=1767369763</img1>
+        <img2>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/texnoderma-50cm-kremasto-mentagion-donti-apo-ashmi-925-kosmhmata-emmanuela-625679.jpg?v=1767369768</img2>
+        <img3>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/texnoderma-50cm-kremasto-mentagion-donti-apo-ashmi-925-kosmhmata-emmanuela-109493.jpg?v=1767369773</img3>
+        <img4>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/texnoderma-50cm-kremasto-mentagion-donti-apo-ashmi-925-kosmhmata-emmanuela-343986.jpg?v=1767369779</img4>
+        <img5>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/texnoderma-50cm-kremasto-mentagion-donti-apo-ashmi-925-kosmhmata-emmanuela-774928.jpg?v=1767369782</img5>
+      </imagesURL>
+      <price>64.00</price>
+      <category_path>Κοσμήματα-&gt;Μενταγιόν-&gt;Ανδρικά μενταγιόν</category_path>
+      <availability>Παράδοση σε 1-3 ημέρες</availability>
+      <stock>Y</stock>
+      <brand>Emmanuela - handcrafted for you</brand>
+      <MPN>CIBI1877pe</MPN>
+      <color>ασημί</color>
       <weight>5</weight>
       <shipping>0</shipping>
     </product>
@@ -7339,7 +7462,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54860602343758</MPN>
+      <MPN>8028MXP</MPN>
       <color>μαύρο</color>
       <weight>1</weight>
       <shipping>0</shipping>
@@ -7383,7 +7506,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54860602310990</MPN>
+      <MPN>8028MSP</MPN>
       <color>ασημί</color>
       <weight>1</weight>
       <shipping>0</shipping>
@@ -7413,7 +7536,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54860602376526</MPN>
+      <MPN>8028MGP</MPN>
       <color>χρυσό</color>
       <weight>1</weight>
       <shipping>0</shipping>
@@ -7617,7 +7740,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54866768363854</MPN>
+      <MPN>1321MSP</MPN>
       <color>ασημί</color>
       <weight>2</weight>
       <shipping>0</shipping>
@@ -7657,7 +7780,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54866768396622</MPN>
+      <MPN>1321MOP</MPN>
       <color>γκρι</color>
       <weight>2</weight>
       <shipping>0</shipping>
@@ -7687,7 +7810,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54866768429390</MPN>
+      <MPN>1321MGP</MPN>
       <color>χρυσό</color>
       <weight>2</weight>
       <shipping>0</shipping>
@@ -7725,7 +7848,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54866768462158</MPN>
+      <MPN>1321MXP</MPN>
       <color>μαύρο</color>
       <weight>2</weight>
       <shipping>0</shipping>
@@ -7821,7 +7944,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54860498108750</MPN>
+      <MPN>1322MOP</MPN>
       <color>γκρι</color>
       <weight>2</weight>
       <shipping>0</shipping>
@@ -7861,7 +7984,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54860498141518</MPN>
+      <MPN>1322MXP</MPN>
       <color>μαύρο</color>
       <weight>2</weight>
       <shipping>0</shipping>
@@ -7891,7 +8014,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54860498174286</MPN>
+      <MPN>1322MSP</MPN>
       <color>ασημί</color>
       <weight>2</weight>
       <shipping>0</shipping>
@@ -7929,7 +8052,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54860498207054</MPN>
+      <MPN>1322MGP</MPN>
       <color>χρυσό</color>
       <weight>2</weight>
       <shipping>0</shipping>
@@ -8010,7 +8133,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54866554454350</MPN>
+      <MPN>1309MXP</MPN>
       <color>μαύρο</color>
       <weight>1</weight>
       <shipping>0</shipping>
@@ -8040,7 +8163,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54866554487118</MPN>
+      <MPN>1309MSP</MPN>
       <color>ασημί</color>
       <weight>1</weight>
       <shipping>0</shipping>
@@ -8070,7 +8193,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54866554519886</MPN>
+      <MPN>1309MGP</MPN>
       <color>χρυσό</color>
       <weight>1</weight>
       <shipping>0</shipping>
@@ -8110,7 +8233,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54866554552654</MPN>
+      <MPN>1309MOP</MPN>
       <color>γκρι</color>
       <weight>1</weight>
       <shipping>0</shipping>
@@ -8589,7 +8712,7 @@
     </product>
     <product>
       <productId>31374006583331</productId>
-      <title><![CDATA[Μενταγιόν ανδρικό μηχανή εσπρέσσο χειροποίητο από ασήμι 925]]></title>
+      <title><![CDATA[Μενταγιόν ανδρικό μηχανή εσπρέσο χειροποίητο από ασήμι 925]]></title>
       <productURL>https://emmanuela.gr/products/andriko-kremasto-kafetiera-espresso</productURL>
       <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/texnoderma-50cm-kremasto-mentagion-mhxanh-espresso-apo-ashmi-925-kosmhmata-emmanuela-722043.jpg?v=1767368433</imageURL>
       <price>64.00</price>
@@ -8957,7 +9080,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54857572286798</MPN>
+      <MPN>1304MSP</MPN>
       <color>ασημί</color>
       <weight>2</weight>
       <shipping>0</shipping>
@@ -8987,7 +9110,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54857572319566</MPN>
+      <MPN>1304MXP</MPN>
       <color>μαύρο</color>
       <weight>2</weight>
       <shipping>0</shipping>
@@ -9017,7 +9140,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54857572352334</MPN>
+      <MPN>1304MGP</MPN>
       <color>χρυσό</color>
       <weight>2</weight>
       <shipping>0</shipping>
@@ -9815,7 +9938,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54860568166734</MPN>
+      <MPN>1312MGP</MPN>
       <color>χρυσό</color>
       <weight>1</weight>
       <shipping>0</shipping>
@@ -9845,7 +9968,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54860568199502</MPN>
+      <MPN>1312MXP</MPN>
       <color>μαύρο</color>
       <weight>1</weight>
       <shipping>0</shipping>
@@ -9875,7 +9998,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54860568232270</MPN>
+      <MPN>1312MSP</MPN>
       <color>ασημί</color>
       <weight>1</weight>
       <shipping>0</shipping>
@@ -9913,7 +10036,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54860568265038</MPN>
+      <MPN>1312MOP</MPN>
       <color>γκρι</color>
       <weight>1</weight>
       <shipping>0</shipping>
@@ -10522,6 +10645,21 @@
       <brand>Emmanuela - handcrafted for you</brand>
       <MPN>1161H</MPN>
       <color>ασημί</color>
+      <weight>2</weight>
+      <shipping>0</shipping>
+    </product>
+    <product>
+      <productId>31688674508835</productId>
+      <title><![CDATA[Σκουλαρίκια καρφωτά κλειδιά του σολ χειροποίητα από επιχρυσωμένο ασήμι 925]]></title>
+      <productURL>https://emmanuela.gr/products/karfota-skoularikia-kleidia-sol</productURL>
+      <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/karfota-skoularikia-kleidia-sol-epixrysomena-kosmimata-emmanuela.jpg?v=1798457765</imageURL>
+      <price>54.00</price>
+      <category_path>Κοσμήματα-&gt;Σκουλαρίκια-&gt;Γυναικεία σκουλαρίκια</category_path>
+      <availability>Παράδοση σε 1-3 ημέρες</availability>
+      <stock>Y</stock>
+      <brand>Emmanuela - handcrafted for you</brand>
+      <MPN>1161G</MPN>
+      <color>χρυσό</color>
       <weight>2</weight>
       <shipping>0</shipping>
     </product>
@@ -11320,6 +11458,26 @@
       <shipping>0</shipping>
     </product>
     <product>
+      <productId>31720249884707</productId>
+      <title><![CDATA[Σκουλαρίκι ear cuff μικρό κλαδί με μαργαριτάρι αριστερό αυτί χειροποίητο από ασήμι 925]]></title>
+      <productURL>https://emmanuela.gr/products/skoulariki-ear-cuff-mikro-kladi-margaritari</productURL>
+      <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/epixryswmeno-skoylariki-cuff-mikro-kladi-me-margaritari-apo-ashmi-925-kosmhmata-emmanuela-453930.jpg?v=1767363168</imageURL>
+      <imagesURL>
+        <img1>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/epixryswmeno-skoylariki-cuff-mikro-kladi-me-margaritari-apo-ashmi-925-kosmhmata-emmanuela-453930.jpg?v=1767363168</img1>
+        <img2>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/epixryswmeno-skoylariki-cuff-mikro-kladi-me-margaritari-apo-ashmi-925-kosmhmata-emmanuela-844262.jpg?v=1767363173</img2>
+        <img3>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/epixryswmeno-skoylariki-cuff-mikro-kladi-me-margaritari-apo-ashmi-925-kosmhmata-emmanuela-823560.jpg?v=1767363178</img3>
+      </imagesURL>
+      <price>69.00</price>
+      <category_path>Κοσμήματα-&gt;Σκουλαρίκια-&gt;Γυναικεία σκουλαρίκια</category_path>
+      <availability>Παράδοση σε 1-3 ημέρες</availability>
+      <stock>Y</stock>
+      <brand>Emmanuela - handcrafted for you</brand>
+      <MPN>8017</MPN>
+      <color>ασημί</color>
+      <weight>2</weight>
+      <shipping>0</shipping>
+    </product>
+    <product>
       <productId>31720274001955</productId>
       <title><![CDATA[Σκουλαρίκια pins κυματιστά χειροποίητα από ασήμι 925]]></title>
       <productURL>https://emmanuela.gr/products/skoularikia-ear-pins-kymatista</productURL>
@@ -11834,6 +11992,51 @@
       <shipping>0</shipping>
     </product>
     <product>
+      <productId>31720649097251</productId>
+      <title><![CDATA[Σκουλαρίκι ear cuff φύλλα ελιάς μεγάλο αριστερό αυτί χειροποίητο από ροζ επιχρυσωμένο ασήμι 925]]></title>
+      <productURL>https://emmanuela.gr/products/skoulariki-ear-cuff-fylla-elias</productURL>
+      <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/skoulariki-ear-cuff-fylla-elias-roz-epixrysomeno-kosmimata-emmanuela.jpg?v=1798457652</imageURL>
+      <price>89.00</price>
+      <category_path>Κοσμήματα-&gt;Σκουλαρίκια-&gt;Γυναικεία σκουλαρίκια</category_path>
+      <availability>Παράδοση σε 1-3 ημέρες</availability>
+      <stock>Y</stock>
+      <brand>Emmanuela - handcrafted for you</brand>
+      <MPN>8026</MPN>
+      <color>ροζ</color>
+      <weight>2</weight>
+      <shipping>0</shipping>
+    </product>
+    <product>
+      <productId>31720649130019</productId>
+      <title><![CDATA[Σκουλαρίκι ear cuff φύλλα ελιάς μεγάλο δεξί αυτί χειροποίητο από ροζ επιχρυσωμένο ασήμι 925]]></title>
+      <productURL>https://emmanuela.gr/products/skoulariki-ear-cuff-fylla-elias</productURL>
+      <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/skoulariki-ear-cuff-fylla-elias-roz-epixrysomeno-kosmimata-emmanuela.jpg?v=1798457652</imageURL>
+      <price>89.00</price>
+      <category_path>Κοσμήματα-&gt;Σκουλαρίκια-&gt;Γυναικεία σκουλαρίκια</category_path>
+      <availability>Παράδοση σε 1-3 ημέρες</availability>
+      <stock>Y</stock>
+      <brand>Emmanuela - handcrafted for you</brand>
+      <MPN>8026</MPN>
+      <color>ροζ</color>
+      <weight>2</weight>
+      <shipping>0</shipping>
+    </product>
+    <product>
+      <productId>31720649162787</productId>
+      <title><![CDATA[Σκουλαρίκια ear cuff φύλλα ελιάς μεγάλα χειροποίητα από ροζ επιχρυσωμένο ασήμι 925]]></title>
+      <productURL>https://emmanuela.gr/products/skoulariki-ear-cuff-fylla-elias</productURL>
+      <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/skoulariki-ear-cuff-fylla-elias-roz-epixrysomeno-kosmimata-emmanuela.jpg?v=1798457652</imageURL>
+      <price>129.00</price>
+      <category_path>Κοσμήματα-&gt;Σκουλαρίκια-&gt;Γυναικεία σκουλαρίκια</category_path>
+      <availability>Παράδοση σε 1-3 ημέρες</availability>
+      <stock>Y</stock>
+      <brand>Emmanuela - handcrafted for you</brand>
+      <MPN>8026</MPN>
+      <color>ροζ</color>
+      <weight>2</weight>
+      <shipping>0</shipping>
+    </product>
+    <product>
       <productId>31724412764195</productId>
       <title><![CDATA[Δαχτυλίδι λιβελούλα με σπείρες χειροποίητο από ασήμι 925]]></title>
       <productURL>https://emmanuela.gr/products/daxtylidi-libeloula-speires</productURL>
@@ -11855,7 +12058,7 @@
     </product>
     <product>
       <productId>31791964356643</productId>
-      <title><![CDATA[Δαχτυλίδι με μαργαριτάρια swarovski χειροποίητο από ασήμι 925]]></title>
+      <title><![CDATA[Δαχτυλίδι με μαργαριτάρια και γνήσια κρύσταλλα χειροποίητο από ασήμι 925]]></title>
       <productURL>https://emmanuela.gr/products/daxtylidi-margaritaria-swarovski</productURL>
       <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/48-daxtylidi-me-margaritaria-swarovski-apo-ashmi-925-kosmhmata-emmanuela-456235.jpg?v=1776421490</imageURL>
       <imagesURL>
@@ -12079,7 +12282,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54866819318094</MPN>
+      <MPN>1305MSP</MPN>
       <color>ασημί</color>
       <weight>1</weight>
       <shipping>0</shipping>
@@ -12109,7 +12312,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54860557713742</MPN>
+      <MPN>1282MXP</MPN>
       <color>μαύρο</color>
       <weight>1</weight>
       <shipping>0</shipping>
@@ -12147,7 +12350,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54860557746510</MPN>
+      <MPN>1282MSP</MPN>
       <color>ασημί</color>
       <weight>1</weight>
       <shipping>0</shipping>
@@ -12177,7 +12380,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54860557779278</MPN>
+      <MPN>1282MGP</MPN>
       <color>χρυσό</color>
       <weight>1</weight>
       <shipping>0</shipping>
@@ -12207,7 +12410,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54860549521742</MPN>
+      <MPN>1311MSP</MPN>
       <color>ασημί</color>
       <weight>2</weight>
       <shipping>0</shipping>
@@ -12237,7 +12440,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54860549554510</MPN>
+      <MPN>1311MGP</MPN>
       <color>χρυσό</color>
       <weight>2</weight>
       <shipping>0</shipping>
@@ -12273,7 +12476,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54860549587278</MPN>
+      <MPN>1311MXP</MPN>
       <color>μαύρο</color>
       <weight>2</weight>
       <shipping>0</shipping>
@@ -12303,7 +12506,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54860549620046</MPN>
+      <MPN>1311MOP</MPN>
       <color>γκρι</color>
       <weight>2</weight>
       <shipping>0</shipping>
@@ -12540,7 +12743,7 @@
     </product>
     <product>
       <productId>31770515996707</productId>
-      <title><![CDATA[Μενταγιόν με ψηφίδες από κεχριμπάρι χειροποίητο από ασήμι 925]]></title>
+      <title><![CDATA[Μενταγιόν με ψηφίδες από κεχριμπάρι χειροποίητο από επιχρυσωμένο ασήμι 925]]></title>
       <productURL>https://emmanuela.gr/products/kremasto-kexrimpari</productURL>
       <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/50cm-kremasto-mentagion-me-pshfides-apo-kexrimpari-apo-ashmi-925-kosmhmata-emmanuela-460539.jpg?v=1767362278</imageURL>
       <price>185.00</price>
@@ -12549,7 +12752,7 @@
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
       <MPN>5065</MPN>
-      <color>ασημί</color>
+      <color>χρυσό</color>
       <weight>7</weight>
       <shipping>0</shipping>
     </product>
@@ -12588,23 +12791,21 @@
       <shipping>0</shipping>
     </product>
     <product>
-      <productId>31829353955363</productId>
+      <productId>31829531951139</productId>
       <title><![CDATA[Μενταγιόν ανδρικό κάμερα καρέκλα χειροποίητο από ασήμι 925]]></title>
-      <productURL>https://emmanuela.gr/products/andriko-kremasto-karekla-kamera</productURL>
-      <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/texnoderma-50cm-kremasto-mentagion-kamera-karekla-apo-ashmi-925-kosmhmata-emmanuela-400815.jpg?v=1767362185</imageURL>
+      <productURL>https://emmanuela.gr/products/andriko-kremasto-karekla-kamera?variant=31829531951139</productURL>
+      <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/texnoderma-50cm-kremasto-mentagion-kamera-karekla-apo-ashmi-925-kosmhmata-emmanuela-653558.jpg?v=1767362179</imageURL>
       <imagesURL>
-        <img1>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/texnoderma-50cm-kremasto-mentagion-kamera-karekla-apo-ashmi-925-kosmhmata-emmanuela-400815.jpg?v=1767362185</img1>
-        <img2>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/texnoderma-50cm-kremasto-mentagion-kamera-karekla-apo-ashmi-925-kosmhmata-emmanuela-643263.jpg?v=1767362190</img2>
-        <img3>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/texnoderma-50cm-kremasto-mentagion-kamera-karekla-apo-ashmi-925-kosmhmata-emmanuela-694628.jpg?v=1767362194</img3>
-        <img4>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/texnoderma-50cm-kremasto-mentagion-kamera-karekla-apo-ashmi-925-kosmhmata-emmanuela-544528.jpg?v=1767362200</img4>
-        <img5>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/texnoderma-50cm-kremasto-mentagion-kamera-karekla-apo-ashmi-925-kosmhmata-emmanuela-899709.jpg?v=1767362203</img5>
+        <img1>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/texnoderma-50cm-kremasto-mentagion-kamera-karekla-apo-ashmi-925-kosmhmata-emmanuela-653558.jpg?v=1767362179</img1>
+        <img2>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/texnoderma-50cm-kremasto-mentagion-kamera-karekla-apo-ashmi-925-kosmhmata-emmanuela-899709.jpg?v=1767362203</img2>
+        <img3>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/texnoderma-50cm-kremasto-mentagion-kamera-karekla-apo-ashmi-925-kosmhmata-emmanuela-913092.jpg?v=1767362208</img3>
       </imagesURL>
-      <price>49.00</price>
+      <price>59.00</price>
       <category_path>Κοσμήματα-&gt;Μενταγιόν-&gt;Ανδρικά μενταγιόν</category_path>
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>CIBI1935pe</MPN>
+      <MPN>LU634CpeCIBI1935pe</MPN>
       <color>ασημί</color>
       <weight>3</weight>
       <shipping>0</shipping>
@@ -12644,7 +12845,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54860575146318</MPN>
+      <MPN>8020SMP</MPN>
       <color>ασημί</color>
       <weight>2</weight>
       <shipping>0</shipping>
@@ -12678,7 +12879,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54860575211854</MPN>
+      <MPN>8020GMP</MPN>
       <color>χρυσό</color>
       <weight>2</weight>
       <shipping>0</shipping>
@@ -12829,14 +13030,14 @@
     <product>
       <productId>49348203348302</productId>
       <title><![CDATA[Σκουλαρίκια κρεμαστά με mother of pearl χειροποίητα από επιχρυσωμένο ασήμι 925]]></title>
-      <productURL>https://emmanuela.gr/products/kremasta-skoularikia-mother-of-pearl</productURL>
+      <productURL>https://emmanuela.gr/products/kremasta-skoularikia-mother-of-pearl?variant=49348203348302</productURL>
       <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/epixryswmena-kremasta-skoylarikia-me-mother-of-pearl-apo-ashmi-925-kosmhmata-emmanuela-173813.jpg?v=1767361932</imageURL>
       <imagesURL>
         <img1>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/epixryswmena-kremasta-skoylarikia-me-mother-of-pearl-apo-ashmi-925-kosmhmata-emmanuela-173813.jpg?v=1767361932</img1>
-        <img2>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/epixryswmena-kremasta-skoylarikia-me-mother-of-pearl-apo-ashmi-925-kosmhmata-emmanuela-203531.jpg?v=1767361944</img2>
+        <img2>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/epixryswmena-kremasta-skoylarikia-me-mother-of-pearl-apo-ashmi-925-kosmhmata-emmanuela-944790.jpg?v=1767361942</img2>
         <img3>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/epixryswmena-kremasta-skoylarikia-me-mother-of-pearl-apo-ashmi-925-kosmhmata-emmanuela-993756.jpg?v=1767361950</img3>
       </imagesURL>
-      <price>89.00</price>
+      <price>119.00</price>
       <category_path>Κοσμήματα-&gt;Σκουλαρίκια-&gt;Γυναικεία σκουλαρίκια</category_path>
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
@@ -12848,13 +13049,9 @@
     <product>
       <productId>49348203381070</productId>
       <title><![CDATA[Σκουλαρίκια κρεμαστά με mother of pearl χειροποίητα από ασήμι 925]]></title>
-      <productURL>https://emmanuela.gr/products/kremasta-skoularikia-mother-of-pearl</productURL>
+      <productURL>https://emmanuela.gr/products/kremasta-skoularikia-mother-of-pearl?variant=49348203381070</productURL>
       <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/ashmenia-kremasta-skoylarikia-me-mother-of-pearl-apo-ashmi-925-kosmhmata-emmanuela-374271.jpg?v=1767361936</imageURL>
-      <imagesURL>
-        <img1>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/ashmenia-kremasta-skoylarikia-me-mother-of-pearl-apo-ashmi-925-kosmhmata-emmanuela-374271.jpg?v=1767361936</img1>
-        <img2>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/ashmenia-kremasta-skoylarikia-me-mother-of-pearl-apo-ashmi-925-kosmhmata-emmanuela-285385.jpg?v=1767361952</img2>
-      </imagesURL>
-      <price>89.00</price>
+      <price>119.00</price>
       <category_path>Κοσμήματα-&gt;Σκουλαρίκια-&gt;Γυναικεία σκουλαρίκια</category_path>
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
@@ -12942,7 +13139,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54842247610702</MPN>
+      <MPN>8052GP</MPN>
       <color>χρυσό</color>
       <shipping>0</shipping>
     </product>
@@ -12984,7 +13181,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54842247643470</MPN>
+      <MPN>8052SP</MPN>
       <color>ασημί</color>
       <shipping>0</shipping>
     </product>
@@ -13026,13 +13223,13 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54842247676238</MPN>
+      <MPN>8052XP</MPN>
       <color>μαύρο</color>
       <shipping>0</shipping>
     </product>
     <product>
       <productId>49348554522958</productId>
-      <title><![CDATA[Βραχιόλι ζευγάρι πλεκτό χειροποίητο από ασήμι 925]]></title>
+      <title><![CDATA[Ζευγάρι βραχιόλια πλεκτά χειροποίητα από ασήμι 925]]></title>
       <productURL>https://emmanuela.gr/products/set-braxiolia-strifta</productURL>
       <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/ashmenia-set-braxiolia-strifta-apo-ashmi-925-kosmhmata-emmanuela-674305.jpg?v=1767361818</imageURL>
       <price>139.00</price>
@@ -13046,7 +13243,7 @@
     </product>
     <product>
       <productId>49348554621262</productId>
-      <title><![CDATA[Βραχιόλι ζευγάρι πλεκτό χειροποίητο από επιχρυσωμένο ασήμι 925]]></title>
+      <title><![CDATA[Ζευγάρι βραχιόλια πλεκτά χειροποίητα από επιχρυσωμένο ασήμι 925]]></title>
       <productURL>https://emmanuela.gr/products/set-braxiolia-strifta</productURL>
       <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/epixryswmena-set-braxiolia-strifta-apo-ashmi-925-kosmhmata-emmanuela-927714.jpg?v=1767361811</imageURL>
       <imagesURL>
@@ -13064,7 +13261,7 @@
     </product>
     <product>
       <productId>49348554719566</productId>
-      <title><![CDATA[Βραχιόλι ζευγάρι πλεκτό χειροποίητο μαύρο από ασήμι 925]]></title>
+      <title><![CDATA[Ζευγάρι βραχιόλια πλεκτά χειροποίητα μαύρα από ασήμι 925]]></title>
       <productURL>https://emmanuela.gr/products/set-braxiolia-strifta</productURL>
       <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/mayro-anthraki-set-braxiolia-strifta-apo-ashmi-925-kosmhmata-emmanuela-184404.jpg?v=1767361829</imageURL>
       <imagesURL>
@@ -13420,7 +13617,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54842295615822</MPN>
+      <MPN>8056GRP</MPN>
       <color>χρυσό</color>
       <shipping>0</shipping>
     </product>
@@ -13474,7 +13671,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54842295681358</MPN>
+      <MPN>8056SBP</MPN>
       <color>ασημί</color>
       <shipping>0</shipping>
     </product>
@@ -13528,7 +13725,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54842295746894</MPN>
+      <MPN>8056XAP</MPN>
       <color>μαύρο</color>
       <shipping>0</shipping>
     </product>
@@ -14010,7 +14207,6 @@
       <imagesURL>
         <img1>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/ashmenio-andriko-skoylariki-krikos-mikros-rabdwtos-apo-ashmi-925-kosmhmata-emmanuela-615174.jpg?v=1767361219</img1>
         <img2>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/oxeidwmeno-andriko-skoylariki-krikos-mikros-rabdwtos-apo-ashmi-925-kosmhmata-emmanuela-390685.jpg?v=1767361225</img2>
-        <img3>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/mayro-anthraki-andriko-skoylariki-krikos-mikros-rabdwtos-apo-ashmi-925-kosmhmata-emmanuela-552421.jpg?v=1767361229</img3>
       </imagesURL>
       <price>54.00</price>
       <category_path>Κοσμήματα-&gt;Σκουλαρίκια-&gt;Ανδρικά σκουλαρίκια</category_path>
@@ -14071,11 +14267,7 @@
       <productId>49357103530318</productId>
       <title><![CDATA[Σκουλαρίκι ανδρικό κρίκος μικρός ραβδωτός χειροποίητο μαύρο από ασήμι 925]]></title>
       <productURL>https://emmanuela.gr/products/andriko-skoulariki-krikos-ravdotos</productURL>
-      <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/oxeidwmeno-andriko-skoylariki-krikos-mikros-rabdwtos-apo-ashmi-925-kosmhmata-emmanuela-485357.jpg?v=1767361209</imageURL>
-      <imagesURL>
-        <img1>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/oxeidwmeno-andriko-skoylariki-krikos-mikros-rabdwtos-apo-ashmi-925-kosmhmata-emmanuela-485357.jpg?v=1767361209</img1>
-        <img2>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/oxeidwmeno-andriko-skoylariki-krikos-mikros-rabdwtos-apo-ashmi-925-kosmhmata-emmanuela-995184.jpg?v=1767361215</img2>
-      </imagesURL>
+      <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/mayro-anthraki-andriko-skoylariki-krikos-mikros-rabdwtos-apo-ashmi-925-kosmhmata-emmanuela-552421.jpg?v=1767361229</imageURL>
       <price>54.00</price>
       <category_path>Κοσμήματα-&gt;Σκουλαρίκια-&gt;Ανδρικά σκουλαρίκια</category_path>
       <availability>Παράδοση σε 1-3 ημέρες</availability>
@@ -14219,7 +14411,7 @@
     </product>
     <product>
       <productId>49357110313294</productId>
-      <title><![CDATA[Σκουλαρίκια κρίκοι διπλοί με ζιργκόν και τυρκουάζ - λευκό ζιρκόν χειροποίητα από επιχρυσωμένο ασήμι 925]]></title>
+      <title><![CDATA[Σκουλαρίκια κρίκοι διπλοί με τυρκουάζ και λευκό ζιργκόν χειροποίητα από επιχρυσωμένο ασήμι 925]]></title>
       <productURL>https://emmanuela.gr/products/skoularikia-krikoi-diploi-zircon</productURL>
       <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/epixryswmena-skoylarikia-krikoi-diploi-me-zirkon-apo-ashmi-925-kosmhmata-emmanuela-931523.jpg?v=1767361038</imageURL>
       <imagesURL>
@@ -14238,7 +14430,7 @@
     </product>
     <product>
       <productId>49357110411598</productId>
-      <title><![CDATA[Σκουλαρίκια κρίκοι διπλοί με ζιργκόν και τυρκουάζ - λευκό ζιρκόν χειροποίητα από ασήμι 925]]></title>
+      <title><![CDATA[Σκουλαρίκια κρίκοι διπλοί με τυρκουάζ και λευκό ζιργκόν χειροποίητα από ασήμι 925]]></title>
       <productURL>https://emmanuela.gr/products/skoularikia-krikoi-diploi-zircon</productURL>
       <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/ashmenia-skoylarikia-krikoi-diploi-me-zirkon-apo-ashmi-925-kosmhmata-emmanuela-615930.jpg?v=1767361056</imageURL>
       <imagesURL>
@@ -14326,7 +14518,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54860607586638</MPN>
+      <MPN>1350MOP</MPN>
       <color>γκρι</color>
       <shipping>0</shipping>
     </product>
@@ -14354,7 +14546,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54860607619406</MPN>
+      <MPN>1350MGP</MPN>
       <color>χρυσό</color>
       <shipping>0</shipping>
     </product>
@@ -14382,7 +14574,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54860607652174</MPN>
+      <MPN>1350MSP</MPN>
       <color>ασημί</color>
       <shipping>0</shipping>
     </product>
@@ -14559,7 +14751,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54842258653518</MPN>
+      <MPN>8057GP</MPN>
       <color>χρυσό</color>
       <shipping>0</shipping>
     </product>
@@ -14605,7 +14797,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54842258686286</MPN>
+      <MPN>8057SP</MPN>
       <color>ασημί</color>
       <shipping>0</shipping>
     </product>
@@ -14633,7 +14825,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54842289357134</MPN>
+      <MPN>8060GP</MPN>
       <color>χρυσό</color>
       <shipping>0</shipping>
     </product>
@@ -14661,7 +14853,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54842289389902</MPN>
+      <MPN>8060SP</MPN>
       <color>ασημί</color>
       <shipping>0</shipping>
     </product>
@@ -14793,7 +14985,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54842203537742</MPN>
+      <MPN>8062GP</MPN>
       <color>χρυσό</color>
       <shipping>0</shipping>
     </product>
@@ -14829,7 +15021,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54842203570510</MPN>
+      <MPN>8062SP</MPN>
       <color>ασημί</color>
       <shipping>0</shipping>
     </product>
@@ -14949,7 +15141,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54842235584846</MPN>
+      <MPN>8053SP</MPN>
       <color>ασημί</color>
       <shipping>0</shipping>
     </product>
@@ -14977,7 +15169,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54842235552078</MPN>
+      <MPN>8053GP</MPN>
       <color>χρυσό</color>
       <shipping>0</shipping>
     </product>
@@ -15005,7 +15197,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54842235617614</MPN>
+      <MPN>8053XP</MPN>
       <color>μαύρο</color>
       <shipping>0</shipping>
     </product>
@@ -15047,7 +15239,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54857566945614</MPN>
+      <MPN>8055SP</MPN>
       <color>ασημί</color>
       <shipping>0</shipping>
     </product>
@@ -15089,7 +15281,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54857566880078</MPN>
+      <MPN>8055OP</MPN>
       <color>γκρι</color>
       <shipping>0</shipping>
     </product>
@@ -15131,7 +15323,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54857566912846</MPN>
+      <MPN>8055GP</MPN>
       <color>χρυσό</color>
       <shipping>0</shipping>
     </product>
@@ -15177,7 +15369,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54860599886158</MPN>
+      <MPN>8055MOP</MPN>
       <color>γκρι</color>
       <shipping>0</shipping>
     </product>
@@ -15219,7 +15411,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54860599918926</MPN>
+      <MPN>8055MGP</MPN>
       <color>χρυσό</color>
       <shipping>0</shipping>
     </product>
@@ -15261,7 +15453,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54860599951694</MPN>
+      <MPN>8055MSP</MPN>
       <color>ασημί</color>
       <shipping>0</shipping>
     </product>
@@ -15650,7 +15842,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54866548523342</MPN>
+      <MPN>1337MOP</MPN>
       <color>γκρι</color>
       <shipping>0</shipping>
     </product>
@@ -15686,7 +15878,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54866548556110</MPN>
+      <MPN>1337MSP</MPN>
       <color>ασημί</color>
       <shipping>0</shipping>
     </product>
@@ -15714,7 +15906,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54866548588878</MPN>
+      <MPN>1337MGP</MPN>
       <color>χρυσό</color>
       <shipping>0</shipping>
     </product>
@@ -15987,14 +16179,14 @@
     <product>
       <productId>49401161187662</productId>
       <title><![CDATA[Σκουλαρίκια κρεμαστά τριγωνικά χειροποίητα από επιχρυσωμένο ασήμι 925]]></title>
-      <productURL>https://emmanuela.gr/products/kremasta-trigonika-skoularikia</productURL>
+      <productURL>https://emmanuela.gr/products/kremasta-trigonika-skoularikia?variant=49401161187662</productURL>
       <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/epixryswmena-kremasta-trigwnika-skoylarikia-apo-ashmi-925-kosmhmata-emmanuela-173454.jpg?v=1767359633</imageURL>
       <imagesURL>
         <img1>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/epixryswmena-kremasta-trigwnika-skoylarikia-apo-ashmi-925-kosmhmata-emmanuela-173454.jpg?v=1767359633</img1>
-        <img2>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/epixryswmena-kremasta-trigwnika-skoylarikia-apo-ashmi-925-kosmhmata-emmanuela-102369.jpg?v=1767359664</img2>
-        <img3>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/epixryswmena-kremasta-trigwnika-skoylarikia-apo-ashmi-925-kosmhmata-emmanuela-955758.jpg?v=1767359670</img3>
+        <img2>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/epixryswmena-kremasta-trigwnika-skoylarikia-apo-ashmi-925-kosmhmata-emmanuela-806712.jpg?v=1767359641</img2>
+        <img3>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/epixryswmena-kremasta-trigwnika-skoylarikia-apo-ashmi-925-kosmhmata-emmanuela-153816.jpg?v=1767359649</img3>
       </imagesURL>
-      <price>59.00</price>
+      <price>79.00</price>
       <category_path>Κοσμήματα-&gt;Σκουλαρίκια-&gt;Γυναικεία σκουλαρίκια</category_path>
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
@@ -16006,13 +16198,9 @@
     <product>
       <productId>49401161220430</productId>
       <title><![CDATA[Σκουλαρίκια κρεμαστά τριγωνικά χειροποίητα από ασήμι 925]]></title>
-      <productURL>https://emmanuela.gr/products/kremasta-trigonika-skoularikia</productURL>
+      <productURL>https://emmanuela.gr/products/kremasta-trigonika-skoularikia?variant=49401161220430</productURL>
       <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/ashmenia-kremasta-trigwnika-skoylarikia-apo-ashmi-925-kosmhmata-emmanuela-898157.jpg?v=1767359637</imageURL>
-      <imagesURL>
-        <img1>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/ashmenia-kremasta-trigwnika-skoylarikia-apo-ashmi-925-kosmhmata-emmanuela-898157.jpg?v=1767359637</img1>
-        <img2>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/ashmenia-kremasta-trigwnika-skoylarikia-apo-ashmi-925-kosmhmata-emmanuela-230386.jpg?v=1767359650</img2>
-      </imagesURL>
-      <price>59.00</price>
+      <price>79.00</price>
       <category_path>Κοσμήματα-&gt;Σκουλαρίκια-&gt;Γυναικεία σκουλαρίκια</category_path>
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
@@ -16023,7 +16211,7 @@
     </product>
     <product>
       <productId>49401162858830</productId>
-      <title><![CDATA[Σκουλαρίκια καρφωτά μάτια με μπλε ζιρκόν χειροποίητα από ασήμι 925]]></title>
+      <title><![CDATA[Σκουλαρίκια καρφωτά μάτια με μπλε ζιργκόν χειροποίητα από ασήμι 925]]></title>
       <productURL>https://emmanuela.gr/products/karfota-skoularikia-matia</productURL>
       <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/ashmenia-karfwta-skoylarikia-matia-apo-ashmi-925-kosmhmata-emmanuela-179219.jpg?v=1767359603</imageURL>
       <price>59.00</price>
@@ -16037,7 +16225,7 @@
     </product>
     <product>
       <productId>49401162760526</productId>
-      <title><![CDATA[Σκουλαρίκια καρφωτά μάτια με μπλε ζιρκόν χειροποίητα από επιχρυσωμένο ασήμι 925]]></title>
+      <title><![CDATA[Σκουλαρίκια καρφωτά μάτια με μπλε ζιργκόν χειροποίητα από επιχρυσωμένο ασήμι 925]]></title>
       <productURL>https://emmanuela.gr/products/karfota-skoularikia-matia</productURL>
       <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/epixryswmena-karfwta-skoylarikia-matia-apo-ashmi-925-kosmhmata-emmanuela-375791.jpg?v=1767359627</imageURL>
       <imagesURL>
@@ -16207,7 +16395,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54860551487822</MPN>
+      <MPN>1360MOWP</MPN>
       <color>γκρι</color>
       <shipping>0</shipping>
     </product>
@@ -16235,7 +16423,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54860551520590</MPN>
+      <MPN>1360MGXP</MPN>
       <color>χρυσό</color>
       <shipping>0</shipping>
     </product>
@@ -16263,7 +16451,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54860551553358</MPN>
+      <MPN>1360MSXP</MPN>
       <color>ασημί</color>
       <shipping>0</shipping>
     </product>
@@ -16400,7 +16588,7 @@
     </product>
     <product>
       <productId>49404381233486</productId>
-      <title><![CDATA[Σκουλαρίκι μύτης νούφαρο με τυρκουάζ ζιρκόν χειροποίητο από ασήμι 925]]></title>
+      <title><![CDATA[Σκουλαρίκι μύτης νούφαρο με τυρκουάζ ζιργκόν χειροποίητο από ασήμι 925]]></title>
       <productURL>https://emmanuela.gr/products/skoulariki-mytis-noufaro</productURL>
       <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/ashmenio-skoylariki-myths-noyfaro-apo-ashmi-925-kosmhmata-emmanuela-388014.jpg?v=1767359288</imageURL>
       <imagesURL>
@@ -16418,7 +16606,7 @@
     </product>
     <product>
       <productId>49404381331790</productId>
-      <title><![CDATA[Σκουλαρίκι μύτης νούφαρο με τυρκουάζ ζιρκόν χειροποίητο από επιχρυσωμένο ασήμι 925]]></title>
+      <title><![CDATA[Σκουλαρίκι μύτης νούφαρο με τυρκουάζ ζιργκόν χειροποίητο από επιχρυσωμένο ασήμι 925]]></title>
       <productURL>https://emmanuela.gr/products/skoulariki-mytis-noufaro</productURL>
       <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/epixryswmeno-skoylariki-myths-noyfaro-apo-ashmi-925-kosmhmata-emmanuela-254723.jpg?v=1767359264</imageURL>
       <imagesURL>
@@ -16440,12 +16628,12 @@
     <product>
       <productId>49409677263182</productId>
       <title><![CDATA[Σκουλαρίκια κρεμαστά με μαύρο όνυχα χειροποίητα από επιχρυσωμένο ασήμι 925]]></title>
-      <productURL>https://emmanuela.gr/products/kremasta-skoularikia-mauros-onyxas</productURL>
+      <productURL>https://emmanuela.gr/products/kremasta-skoularikia-mauros-onyxas?variant=49409677263182</productURL>
       <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/epixryswmena-kremasta-skoylarikia-me-mayro-onyxa-apo-ashmi-925-kosmhmata-emmanuela-564910.jpg?v=1767359201</imageURL>
       <imagesURL>
         <img1>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/epixryswmena-kremasta-skoylarikia-me-mayro-onyxa-apo-ashmi-925-kosmhmata-emmanuela-564910.jpg?v=1767359201</img1>
-        <img2>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/epixryswmena-kremasta-skoylarikia-me-mayro-onyxa-apo-ashmi-925-kosmhmata-emmanuela-528486.jpg?v=1767359246</img2>
-        <img3>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/epixryswmena-kremasta-skoylarikia-me-mayro-onyxa-apo-ashmi-925-kosmhmata-emmanuela-198787.jpg?v=1767359251</img3>
+        <img2>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/epixryswmena-kremasta-skoylarikia-me-mayro-onyxa-apo-ashmi-925-kosmhmata-emmanuela-974387.jpg?v=1767359216</img2>
+        <img3>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/ashmenia-kremasta-skoylarikia-me-mayro-onyxa-apo-ashmi-925-kosmhmata-emmanuela-446990.jpg?v=1767359222</img3>
       </imagesURL>
       <price>89.00</price>
       <category_path>Κοσμήματα-&gt;Σκουλαρίκια-&gt;Γυναικεία σκουλαρίκια</category_path>
@@ -16459,12 +16647,8 @@
     <product>
       <productId>49409677295950</productId>
       <title><![CDATA[Σκουλαρίκια κρεμαστά με μαύρο όνυχα χειροποίητα από ασήμι 925]]></title>
-      <productURL>https://emmanuela.gr/products/kremasta-skoularikia-mauros-onyxas</productURL>
+      <productURL>https://emmanuela.gr/products/kremasta-skoularikia-mauros-onyxas?variant=49409677295950</productURL>
       <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/ashmenia-kremasta-skoylarikia-me-mayro-onyxa-apo-ashmi-925-kosmhmata-emmanuela-640980.jpg?v=1767359209</imageURL>
-      <imagesURL>
-        <img1>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/ashmenia-kremasta-skoylarikia-me-mayro-onyxa-apo-ashmi-925-kosmhmata-emmanuela-640980.jpg?v=1767359209</img1>
-        <img2>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/ashmenia-kremasta-skoylarikia-me-mayro-onyxa-apo-ashmi-925-kosmhmata-emmanuela-452196.jpg?v=1767359226</img2>
-      </imagesURL>
       <price>89.00</price>
       <category_path>Κοσμήματα-&gt;Σκουλαρίκια-&gt;Γυναικεία σκουλαρίκια</category_path>
       <availability>Παράδοση σε 1-3 ημέρες</availability>
@@ -16519,12 +16703,13 @@
     <product>
       <productId>49468415213902</productId>
       <title><![CDATA[Σκουλαρίκια τριγωνικά χειροποίητα από επιχρυσωμένο ασήμι 925]]></title>
-      <productURL>https://emmanuela.gr/products/karfota-trigonika-skoularikia</productURL>
+      <productURL>https://emmanuela.gr/products/karfota-trigonika-skoularikia?variant=49468415213902</productURL>
       <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/epixryswmena-trigwnika-skoylarikia-apo-ashmi-925-kosmhmata-emmanuela-518363.jpg?v=1767359095</imageURL>
       <imagesURL>
         <img1>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/epixryswmena-trigwnika-skoylarikia-apo-ashmi-925-kosmhmata-emmanuela-518363.jpg?v=1767359095</img1>
-        <img2>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/epixryswmena-trigwnika-skoylarikia-apo-ashmi-925-kosmhmata-emmanuela-315595.jpg?v=1767359113</img2>
+        <img2>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/epixryswmena-trigwnika-skoylarikia-apo-ashmi-925-kosmhmata-emmanuela-476576.jpg?v=1767359108</img2>
         <img3>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/epixryswmena-trigwnika-skoylarikia-apo-ashmi-925-kosmhmata-emmanuela-772134.jpg?v=1767359120</img3>
+        <img4>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/ashmenia-trigwnika-skoylarikia-apo-ashmi-925-kosmhmata-emmanuela-269021.jpg?v=1767359132</img4>
       </imagesURL>
       <price>59.00</price>
       <category_path>Κοσμήματα-&gt;Σκουλαρίκια-&gt;Γυναικεία σκουλαρίκια</category_path>
@@ -16538,12 +16723,8 @@
     <product>
       <productId>49468415246670</productId>
       <title><![CDATA[Σκουλαρίκια τριγωνικά χειροποίητα από ασήμι 925]]></title>
-      <productURL>https://emmanuela.gr/products/karfota-trigonika-skoularikia</productURL>
+      <productURL>https://emmanuela.gr/products/karfota-trigonika-skoularikia?variant=49468415246670</productURL>
       <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/ashmenia-trigwnika-skoylarikia-apo-ashmi-925-kosmhmata-emmanuela-820740.jpg?v=1767359101</imageURL>
-      <imagesURL>
-        <img1>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/ashmenia-trigwnika-skoylarikia-apo-ashmi-925-kosmhmata-emmanuela-820740.jpg?v=1767359101</img1>
-        <img2>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/ashmenia-trigwnika-skoylarikia-apo-ashmi-925-kosmhmata-emmanuela-222609.jpg?v=1767359127</img2>
-      </imagesURL>
       <price>59.00</price>
       <category_path>Κοσμήματα-&gt;Σκουλαρίκια-&gt;Γυναικεία σκουλαρίκια</category_path>
       <availability>Παράδοση σε 1-3 ημέρες</availability>
@@ -16564,7 +16745,7 @@
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
       <MPN>5036G45</MPN>
-      <color>ασημί</color>
+      <color>χρυσό</color>
       <shipping>0</shipping>
     </product>
     <product>
@@ -16652,44 +16833,6 @@
       <shipping>0</shipping>
     </product>
     <product>
-      <productId>49466721468750</productId>
-      <title><![CDATA[Σκουλαρίκια κρεμαστά με λάπις λάζουλι χειροποίητα από επιχρυσωμένο ασήμι 925]]></title>
-      <productURL>https://emmanuela.gr/products/kremasta-skoularikia-lapis-lazuli</productURL>
-      <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/il_fullxfull.5705007130_49i8.jpg?v=1767358915</imageURL>
-      <imagesURL>
-        <img1>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/il_fullxfull.5705007130_49i8.jpg?v=1767358915</img1>
-        <img2>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/il_fullxfull.5707757636_3s8c.jpg?v=1767358931</img2>
-        <img3>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/il_fullxfull.5455604514_55a3.jpg?v=1767358951</img3>
-        <img4>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/il_fullxfull.5707842646_rqp6.jpg?v=1767358963</img4>
-      </imagesURL>
-      <price>89.00</price>
-      <category_path>Κοσμήματα-&gt;Σκουλαρίκια-&gt;Γυναικεία σκουλαρίκια</category_path>
-      <availability>Παράδοση σε 1-3 ημέρες</availability>
-      <stock>Y</stock>
-      <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>1386G</MPN>
-      <color>χρυσό</color>
-      <shipping>0</shipping>
-    </product>
-    <product>
-      <productId>49466721534286</productId>
-      <title><![CDATA[Σκουλαρίκια κρεμαστά με λάπις λάζουλι χειροποίητα από ασήμι 925]]></title>
-      <productURL>https://emmanuela.gr/products/kremasta-skoularikia-lapis-lazuli</productURL>
-      <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/il_fullxfull.5753065913_8f7y.jpg?v=1767358937</imageURL>
-      <imagesURL>
-        <img1>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/il_fullxfull.5753065913_8f7y.jpg?v=1767358937</img1>
-        <img2>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/il_fullxfull.5455604572_i4ac.jpg?v=1767358969</img2>
-      </imagesURL>
-      <price>89.00</price>
-      <category_path>Κοσμήματα-&gt;Σκουλαρίκια-&gt;Γυναικεία σκουλαρίκια</category_path>
-      <availability>Παράδοση σε 1-3 ημέρες</availability>
-      <stock>Y</stock>
-      <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>1386S</MPN>
-      <color>ασημί</color>
-      <shipping>0</shipping>
-    </product>
-    <product>
       <productId>49411871244622</productId>
       <title><![CDATA[Σκουλαρίκια pins στάχυα με ζιργκόν και γαλάζια πέτρα χειροποίητα μαύρα από ασήμι 925]]></title>
       <productURL>https://emmanuela.gr/products/skoularikia-ear-pins-staxya</productURL>
@@ -16736,6 +16879,21 @@
       <shipping>0</shipping>
     </product>
     <product>
+      <productId>49467126120782</productId>
+      <title><![CDATA[Δαχτυλίδι νούφαρο με τυρκουάζ πέτρα χειροποίητο από ασήμι 925]]></title>
+      <productURL>https://emmanuela.gr/products/daxtylidi-noufaro-zircon</productURL>
+      <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/daxtylidi-noufaro-zircon-asimenio-tyrkouaz-kosmimata-emmanuela.jpg?v=1798457924</imageURL>
+      <price>59.00</price>
+      <category_path>Κοσμήματα-&gt;Δαχτυλίδια-&gt;Γυναικεία δαχτυλίδια</category_path>
+      <availability>Παράδοση σε 1-3 ημέρες</availability>
+      <stock>Y</stock>
+      <brand>Emmanuela - handcrafted for you</brand>
+      <MPN>2126ST6</MPN>
+      <color>ασημί</color>
+      <size>52,55,57,59</size>
+      <shipping>0</shipping>
+    </product>
+    <product>
       <productId>49467126284622</productId>
       <title><![CDATA[Δαχτυλίδι νούφαρο με τυρκουάζ πέτρα χειροποίητο από επιχρυσωμένο ασήμι 925]]></title>
       <productURL>https://emmanuela.gr/products/daxtylidi-noufaro-zircon</productURL>
@@ -16773,7 +16931,7 @@
     </product>
     <product>
       <productId>49467131658574</productId>
-      <title><![CDATA[Σκουλαρίκια pins με πολύχρωμα ζιργκόν και πολύχρωμα ζιρκόν χειροποίητα από επιχρυσωμένο ασήμι 925]]></title>
+      <title><![CDATA[Σκουλαρίκια pins με πολύχρωμα ζιργκόν χειροποίητα από επιχρυσωμένο ασήμι 925]]></title>
       <productURL>https://emmanuela.gr/products/skoularikia-ear-pins-polyxrwmq-zircon</productURL>
       <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/epixryswmena-skoylarikia-pins-me-polyxrwma-zirkon-apo-ashmi-925-kosmhmata-emmanuela-509546.jpg?v=1767358773</imageURL>
       <imagesURL>
@@ -16791,7 +16949,7 @@
     </product>
     <product>
       <productId>49467131593038</productId>
-      <title><![CDATA[Σκουλαρίκια pins με πολύχρωμα ζιργκόν και πολύχρωμα ζιρκόν χειροποίητα από ασήμι 925]]></title>
+      <title><![CDATA[Σκουλαρίκια pins με πολύχρωμα ζιργκόν χειροποίητα από ασήμι 925]]></title>
       <productURL>https://emmanuela.gr/products/skoularikia-ear-pins-polyxrwmq-zircon</productURL>
       <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/ashmenia-skoylarikia-pins-me-polyxrwma-zirkon-apo-ashmi-925-kosmhmata-emmanuela-240889.jpg?v=1767358777</imageURL>
       <imagesURL>
@@ -16935,7 +17093,7 @@
     </product>
     <product>
       <productId>49467324760398</productId>
-      <title><![CDATA[Σκουλαρίκια pins με ζιργκόν και μαύρα ζιρκόν χειροποίητα από επιχρυσωμένο ασήμι 925]]></title>
+      <title><![CDATA[Σκουλαρίκια pins με μαύρα ζιργκόν χειροποίητα από επιχρυσωμένο ασήμι 925]]></title>
       <productURL>https://emmanuela.gr/products/skoularikia-ear-pins-zircon</productURL>
       <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/epixryswmena-skoylarikia-pins-me-zirkon-apo-ashmi-925-kosmhmata-emmanuela-662859.jpg?v=1767358615</imageURL>
       <imagesURL>
@@ -16953,7 +17111,7 @@
     </product>
     <product>
       <productId>49467324825934</productId>
-      <title><![CDATA[Σκουλαρίκια pins με ζιργκόν και μαύρα ζιρκόν χειροποίητα από ασήμι 925]]></title>
+      <title><![CDATA[Σκουλαρίκια pins με μαύρα ζιργκόν χειροποίητα από ασήμι 925]]></title>
       <productURL>https://emmanuela.gr/products/skoularikia-ear-pins-zircon</productURL>
       <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/ashmenia-skoylarikia-pins-me-zirkon-apo-ashmi-925-kosmhmata-emmanuela-426926.jpg?v=1767358622</imageURL>
       <imagesURL>
@@ -17121,6 +17279,20 @@
       <shipping>0</shipping>
     </product>
     <product>
+      <productId>49707851383118</productId>
+      <title><![CDATA[Βραχιόλι φίδι με ζιργκόν και ρουμπινί πέτρα χειροποίητο από ασήμι 925]]></title>
+      <productURL>https://emmanuela.gr/products/braxioli-fidi</productURL>
+      <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/braxioli-fidi-asimenio-me-roympini-kosmimata-emmanuela.jpg?v=1798457896</imageURL>
+      <price>79.00</price>
+      <category_path>Κοσμήματα-&gt;Βραχιόλια-&gt;Γυναικεία βραχιόλια</category_path>
+      <availability>Παράδοση σε 1-3 ημέρες</availability>
+      <stock>Y</stock>
+      <brand>Emmanuela - handcrafted for you</brand>
+      <MPN>3049SRS</MPN>
+      <color>ασημί</color>
+      <shipping>0</shipping>
+    </product>
+    <product>
       <productId>49707951620430</productId>
       <title><![CDATA[Καρφίτσα φύλλα με μαργαριτάρια χειροποίητη από ασήμι 925]]></title>
       <productURL>https://emmanuela.gr/products/karfitsa-fylla-margaritaria</productURL>
@@ -17178,6 +17350,22 @@
       <shipping>0</shipping>
     </product>
     <product>
+      <productId>49708066996558</productId>
+      <title><![CDATA[Σετ από 3 δαχτυλίδια φίδι με μαύρη πέτρα χειροποίητα από ασήμι 925]]></title>
+      <productURL>https://emmanuela.gr/products/3-daxtylidia-set-fidi</productURL>
+      <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/3-daxtylidia-set-fidi-asimenia-me-mayro-kosmimata-emmanuela.jpg?v=1798457871</imageURL>
+      <price>79.00</price>
+      <category_path>Κοσμήματα-&gt;Δαχτυλίδια-&gt;Γυναικεία δαχτυλίδια</category_path>
+      <availability>Παράδοση σε 1-3 ημέρες</availability>
+      <stock>Y</stock>
+      <brand>Emmanuela - handcrafted for you</brand>
+      <MPN>2122SXS</MPN>
+      <color>ασημί</color>
+      <size>S,M,L</size>
+      <weight>7</weight>
+      <shipping>0</shipping>
+    </product>
+    <product>
       <productId>49708067127630</productId>
       <title><![CDATA[Σετ από 3 δαχτυλίδια φίδι με μαύρη πέτρα χειροποίητα από επιχρυσωμένο ασήμι 925]]></title>
       <productURL>https://emmanuela.gr/products/3-daxtylidia-set-fidi</productURL>
@@ -17196,6 +17384,22 @@
       <brand>Emmanuela - handcrafted for you</brand>
       <MPN>2122GXS</MPN>
       <color>χρυσό</color>
+      <size>S,M,L</size>
+      <weight>7</weight>
+      <shipping>0</shipping>
+    </product>
+    <product>
+      <productId>49708067258702</productId>
+      <title><![CDATA[Σετ από 3 δαχτυλίδια φίδι με μαύρη πέτρα χειροποίητα από ροζ επιχρυσωμένο ασήμι 925]]></title>
+      <productURL>https://emmanuela.gr/products/3-daxtylidia-set-fidi</productURL>
+      <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/3-daxtylidia-set-fidi-roz-epixrysomena-me-mayro-kosmimata-emmanuela.jpg?v=1798457881</imageURL>
+      <price>79.00</price>
+      <category_path>Κοσμήματα-&gt;Δαχτυλίδια-&gt;Γυναικεία δαχτυλίδια</category_path>
+      <availability>Παράδοση σε 1-3 ημέρες</availability>
+      <stock>Y</stock>
+      <brand>Emmanuela - handcrafted for you</brand>
+      <MPN>2122RXS</MPN>
+      <color>ροζ</color>
       <size>S,M,L</size>
       <weight>7</weight>
       <shipping>0</shipping>
@@ -17256,7 +17460,7 @@
     </product>
     <product>
       <productId>51054146912590</productId>
-      <title><![CDATA[Σκουλαρίκια καρφωτά με κρεμαστό ζιργκόν και μπλε ζιρκόν χειροποίητα από επιχρυσωμένο ασήμι 925]]></title>
+      <title><![CDATA[Σκουλαρίκια καρφωτά με κρεμαστό μπλε ζιργκόν χειροποίητα από επιχρυσωμένο ασήμι 925]]></title>
       <productURL>https://emmanuela.gr/products/karfota-skoularikia-me-kremasto-zircon</productURL>
       <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/Untitled-3.png?v=1793870585</imageURL>
       <imagesURL>
@@ -17275,8 +17479,22 @@
       <shipping>0</shipping>
     </product>
     <product>
+      <productId>51054282309966</productId>
+      <title><![CDATA[Μενταγιόν στριφτό με μπλε και πράσινο ζιργκόν χειροποίητο από επιχρυσωμένο ασήμι 925]]></title>
+      <productURL>https://emmanuela.gr/products/kremasto-strifto-syrma-zircon</productURL>
+      <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/epixryswmena-karfwta-skoylarikia-apo-strifto-syrma-me-zirkon-apo-ashmi-925-kosmhmata-emmanuela-762692.jpg?v=1763633047</imageURL>
+      <price>64.00</price>
+      <category_path>Κοσμήματα-&gt;Μενταγιόν-&gt;Γυναικεία μενταγιόν</category_path>
+      <availability>Παράδοση σε 1-3 ημέρες</availability>
+      <stock>Y</stock>
+      <brand>Emmanuela - handcrafted for you</brand>
+      <MPN>5037GBG</MPN>
+      <color>χρυσό</color>
+      <shipping>0</shipping>
+    </product>
+    <product>
       <productId>51054318256462</productId>
-      <title><![CDATA[Σκουλαρίκια καρφωτά από στριφτό σύρμα με ζιργκόν και μωβ και ρουμπινί ζιρκόν χειροποίητα από επιχρυσωμένο ασήμι 925]]></title>
+      <title><![CDATA[Σκουλαρίκια καρφωτά από στριφτό σύρμα με μωβ και ρουμπινί ζιργκόν χειροποίητα από επιχρυσωμένο ασήμι 925]]></title>
       <productURL>https://emmanuela.gr/products/karfota-skoularikia-strifto-syrma-zircon</productURL>
       <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/earrings2.jpg?v=1767358368</imageURL>
       <price>79.00</price>
@@ -17291,7 +17509,7 @@
     </product>
     <product>
       <productId>51054318321998</productId>
-      <title><![CDATA[Σκουλαρίκια καρφωτά από στριφτό σύρμα με ζιργκόν και μωβ και ρουμπινί ζιρκόν χειροποίητα από ασήμι 925]]></title>
+      <title><![CDATA[Σκουλαρίκια καρφωτά από στριφτό σύρμα με μωβ και ρουμπινί ζιργκόν χειροποίητα από ασήμι 925]]></title>
       <productURL>https://emmanuela.gr/products/karfota-skoularikia-strifto-syrma-zircon</productURL>
       <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/earrings3.jpg?v=1767358376</imageURL>
       <price>79.00</price>
@@ -17306,7 +17524,7 @@
     </product>
     <product>
       <productId>55135930155342</productId>
-      <title><![CDATA[Σκουλαρίκια καρφωτά από στριφτό σύρμα με ζιργκόν και μωβ και ρουμπινί ζιρκόν χειροποίητα από ροζ επιχρυσωμένο ασήμι 925]]></title>
+      <title><![CDATA[Σκουλαρίκια καρφωτά από στριφτό σύρμα με μωβ και ρουμπινί ζιργκόν χειροποίητα από ροζ επιχρυσωμένο ασήμι 925]]></title>
       <productURL>https://emmanuela.gr/products/karfota-skoularikia-strifto-syrma-zircon</productURL>
       <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/earrings5.jpg?v=1767358380</imageURL>
       <price>79.00</price>
@@ -17321,7 +17539,7 @@
     </product>
     <product>
       <productId>55135930253646</productId>
-      <title><![CDATA[Σκουλαρίκια καρφωτά από στριφτό σύρμα με ζιργκόν και μωβ και ρουμπινί ζιρκόν χειροποίητα μαύρα από ασήμι 925]]></title>
+      <title><![CDATA[Σκουλαρίκια καρφωτά από στριφτό σύρμα με μωβ και ρουμπινί ζιργκόν χειροποίητα μαύρα από ασήμι 925]]></title>
       <productURL>https://emmanuela.gr/products/karfota-skoularikia-strifto-syrma-zircon</productURL>
       <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/earrings4.jpg?v=1767358386</imageURL>
       <price>79.00</price>
@@ -17426,7 +17644,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54857567404366</MPN>
+      <MPN>8061GSP</MPN>
       <color>χρυσό</color>
       <shipping>0</shipping>
     </product>
@@ -17468,7 +17686,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>EMM-54857567437134</MPN>
+      <MPN>8061SSP</MPN>
       <color>ασημί</color>
       <shipping>0</shipping>
     </product>

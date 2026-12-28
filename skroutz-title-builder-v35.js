@@ -826,6 +826,34 @@ function extractChainInfo(variant) {
 // CORE: build title
 // ============================================
 
+// 24/12/2026: κοσμήματα ΧΩΡΙΣ επιλογή χρώματος που είναι οξειδωμένα το λένε και στον τίτλο («από οξειδωμένο ασήμι 925»). Δύο πελάτες ζήτησαν
+// επιστροφή επειδή «μαύρισε». Θέλει ΚΑΙ τα δύο: χρώμα «Γκρι» στον πίνακα skroutz-jewelry-defaultcolour.json ΚΑΙ περιγραφή που λέει «οξειδωμένο».
+// Μόνο ο τίτλος, όχι τα χαρακτηριστικά. Χωρίς τον πίνακα ή με SKROUTZ_NO_OXIDTITLE=1 = όπως πριν.
+let _greyLabels = null;
+function greyLabels() {
+  if (_greyLabels) return _greyLabels;
+  try { _greyLabels = JSON.parse(require('fs').readFileSync(require('path').join(__dirname, 'skroutz-jewelry-defaultcolour.json'), 'utf8')).labels || {}; } catch { _greyLabels = {}; }
+  return _greyLabels;
+}
+function isOxidisedByDefault(product, variant) {
+  if (process.env.SKROUTZ_NO_OXIDTITLE === '1' || greyLabels()[product.handle] !== 'Γκρι') return false;
+  if ((variant.selectedOptions || []).some((o) => (o.name || '').toLowerCase().includes('χρώμα')) || detectFinishFromTitle(product.title || '')) return false;
+  const text = String(product.description || product.body_html || product.descriptionHtml || '').replace(/<[^>]+>/g, ' ').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/\s+/g, ' ');
+  return /φινιρισμα ?: ?οξειδωμεν|οξειδωμενο ασημι/.test(text);
+}
+
+// 24/12/2026: μία γραφή («ζιργκόν», όπως το e-shop) και μία φορά στον τίτλο. Πριν: «με ζιργκόν και μπλε ζιρκόν», «με πολύχρωμα ζιρκόν
+// και πολύχρωμα ζιρκόν». Μετά: «με μπλε ζιργκόν», «με πολύχρωμα ζιργκόν». Διακόπτης: SKROUTZ_NO_ZTIDY=1 = όπως πριν.
+const Z_COLOUR = /^(μαύρ|λευκ|κόκκιν|πράσιν|μπλε|ροζ|τυρκουάζ|τιρκουάζ|πολύχρωμ|μωβ|ρουμπιν|σομόν)/i;
+function tidyZircon(title) {
+  if (process.env.SKROUTZ_NO_ZTIDY === '1' || !/ζιργ?κόν/.test(title)) return title;
+  const t = title.replace(/ζιρκόν/g, 'ζιργκόν');
+  return t.replace(/(?<![\p{L}\p{N}])με ((?:\p{L}+ ){0,2})ζιργκόν και ((?:(?!ζιργκόν)[\p{L}-]+ )+?)ζιργκόν(?![\p{L}\p{N}])/u, (_m, a, b) => {
+    const keep = a.trim().split(' ').filter((w) => w && !Z_COLOUR.test(w));          // «κρεμαστό» μένει, το χρώμα του τίτλου το λέει ήδη η επιλογή
+    return ['με', ...keep, b.trim().replace(/ - /g, ' και '), 'ζιργκόν'].join(' ');
+  });
+}
+
 function buildSkroutzTitle({ product, variant, skroutzCategory }) {
   // Normalize selectedOptions: some Shopify clients return camelCase 'selectedOptions' on variant,
   // others use 'selected_options' (Python data). Accept both.
@@ -835,7 +863,8 @@ function buildSkroutzTitle({ product, variant, skroutzCategory }) {
   const typeWord = detectJewelryType(product, v, skroutzCategory);
   const gender = detectGender(product, v, skroutzCategory);
   const side = extractSide(v);
-  const { finish, gem } = getFinishForVariant(product, v);
+  const _fg = getFinishForVariant(product, v);
+  const gem = _fg.gem, finish = _fg.finish === 'S' && isOxidisedByDefault(product, v) ? 'O' : _fg.finish;
 
   // Body (type-aware extraction)
   let body = extractTitleBody(product, typeWord);
@@ -1016,7 +1045,12 @@ function buildSkroutzTitle({ product, variant, skroutzCategory }) {
 
   let title = parts.filter(Boolean).join(' ');
   title = title.replace(/\s+/g, ' ').trim();
-  return title;
+  // 25/12/2026: «Ζευγάρι Πλεκτά Βραχιόλια» πουλιέται ως ζευγάρι· ο τίτλος έβγαινε «Βραχιόλι ζευγάρι πλεκτό…». Kill-switch: SKROUTZ_NO_PAIRBRACELET=1.
+  if (isBraceletPair(product, typeWord)) title = title.replace(/^Βραχιόλι ζευγάρι πλεκτό χειροποίητο( μαύρο)?(?= από )/, (_, m) => 'Ζευγάρι βραχιόλια πλεκτά χειροποίητα' + (m ? ' μαύρα' : ''));
+  return tidyZircon(title);
+}
+function isBraceletPair(product, typeWord) {
+  return process.env.SKROUTZ_NO_PAIRBRACELET !== '1' && typeWord === 'Βραχιόλι' && /^Ζευγάρι\s/.test(product.title || '');
 }
 
 // ============================================
@@ -1089,6 +1123,7 @@ function detectPiecesCount({ product, typeWord, variant }) {
   if (typeWord === 'Σκουλαρίκια' || typeWord === 'Στέφανα γάμου') {
     return { count: 2, label: 'Ζευγάρι (2 τεμάχια)' };
   }
+  if (isBraceletPair(product, typeWord)) return { count: 2, label: 'Ζευγάρι (2 τεμάχια)' };
   // 4. Single earring (Μονό variant)
   if (typeWord === 'Σκουλαρίκι') {
     return { count: 1, label: 'Μονό (1 τεμάχιο)' };

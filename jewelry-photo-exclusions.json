@@ -1227,6 +1227,9 @@
    ],
    "Ροζ επιχρυσωμένο - Μπλε": [
     "epixryswmeno-tyrkoyaz-kremasto-mentagion-noyfaro-me-zirkon-apo-ashmi-925-kosmhmata-emmanuela-834889.jpg"
+   ],
+   "Επιχρυσωμένο - Τιρκουάζ": [
+    "roz-epixryswmeno-mple-kremasto-mentagion-noyfaro-me-zirkon-apo-ashmi-925-kosmhmata-emmanuela-577228.jpg"
    ]
   },
   "karfota-skoularikia-margarites-mikres": {
@@ -1333,6 +1336,9 @@
    ],
    "Ασημένιο - Τυρκουάζ": [
     "roz-epixryswmeno-mwb-karfwta-skoylarikia-huggies-me-zirkon-apo-ashmi-925-kosmhmata-emmanuela-875331.jpg"
+   ],
+   "Ασημένιο - Τιρκουάζ": [
+    "roz-epixryswmeno-mwb-karfwta-skoylarikia-huggies-me-zirkon-apo-ashmi-925-kosmhmata-emmanuela-875331.jpg"
    ]
   },
   "karfota-skoularikia-triaines": {
@@ -1385,6 +1391,9 @@
   },
   "kremasta-skoularikia-veli": {
    "Ασημένιο - Τυρκουάζ": [
+    "epixryswmeno-tyrkoyaz-kremasta-skoylarikia-belh-me-smalto-apo-ashmi-925-kosmhmata-emmanuela-265161.jpg"
+   ],
+   "Ασημένιο - Τιρκουάζ": [
     "epixryswmeno-tyrkoyaz-kremasta-skoylarikia-belh-me-smalto-apo-ashmi-925-kosmhmata-emmanuela-265161.jpg"
    ]
   },
@@ -1445,6 +1454,9 @@
     "epixryswmeno-tyrkoyaz-daxtylidi-noyfaro-me-zirkon-apo-ashmi-925-kosmhmata-emmanuela-568061.jpg"
    ],
    "Επιχρυσωμένο - Πράσινο": [
+    "epixryswmeno-tyrkoyaz-daxtylidi-noyfaro-me-zirkon-apo-ashmi-925-kosmhmata-emmanuela-568061.jpg"
+   ],
+   "Επιχρυσωμένο - Τιρκουάζ": [
     "epixryswmeno-tyrkoyaz-daxtylidi-noyfaro-me-zirkon-apo-ashmi-925-kosmhmata-emmanuela-568061.jpg"
    ]
   },
@@ -1552,6 +1564,13 @@
     "from": "Χρυσό",
     "to": "Επιχρυσωμένο"
    }
-  ]
+  ],
+  "2026-12-25": {
+   "date": "2026-12-25",
+   "from": "Τυρκουάζ",
+   "to": "Τιρκουάζ",
+   "keys": 4,
+   "by": "S133 [INVENTORY-SYNC], asked by [SEO]"
+  }
  }
 }

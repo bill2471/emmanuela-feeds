@@ -285,6 +285,75 @@ const GATE_COLOUR_TO_LABEL = {
 };
 const DOMAIN = 'emmanuela.gr';
 
+// ─── OWNPAGE (25/12/2026) ────────────────────────────────────────────────────────────────────────────────────────────
+// Μερικές σελίδες του καταστήματος έχουν ως επιλογή και το σχέδιο ΑΛΛΗΣ σελίδας (πέτρα, μονά ή τριπλά τρίγωνα), με άλλη
+// τιμή. Το feed χωρίζει μόνο με το χρώμα, άρα έβγαινε τίτλος και φωτογραφία του ενός με τιμή ή id του άλλου (25/12: 7
+// καταχωρήσεις BestPrice, 7 GLAMI, 6 Skroutz). Κάθε τέτοια σελίδα βγάζει ΜΟΝΟ το δικό της σχέδιο. Δεδομένα (κοινά και στα
+// τρία feeds): jewelry-own-pages.json, handle → own (κωδικός → φωτογραφίες) και other (ξένοι κωδικοί). Λείπει το αρχείο ⇒ όπως
+// πριν, με προειδοποίηση. Kill-switch: FEED_NO_OWNPAGE=1. ⚠ Το ίδιο κείμενο υπάρχει και στις τρεις γεννήτριες.
+let OWN_PAGES = {};
+if (process.env.FEED_NO_OWNPAGE !== '1') {
+  try {
+    OWN_PAGES = JSON.parse(fs.readFileSync(path.join(__dirname, 'jewelry-own-pages.json'), 'utf8')).pages || {};
+    console.log(`  [OWNPAGE] σελίδες με δικό τους σχέδιο: ${Object.keys(OWN_PAGES).length}`);
+  } catch (e) {
+    console.error(`  [OWNPAGE] WARNING: jewelry-own-pages.json δεν διαβάζεται (${e.message}) — όπως πριν.`);
+  }
+}
+function ownPageSplit(product) {
+  const all = product.variants || [];
+  const page = OWN_PAGES[product.handle];
+  if (!page || !page.own) return { variants: all, ownPhotos: null };
+  const own = page.own, other = page.other || [];
+  const skuOf = v => String(v.sku || '').trim();
+  const keep = all.filter(v => !other.includes(skuOf(v)));
+  if (!keep.length) {
+    console.error(`  [OWNPAGE] WARNING: ${product.handle}: μόνο κωδικοί άλλων σελίδων — όπως πριν.`);
+    return { variants: all, ownPhotos: null };
+  }
+  // Κωδικός που δεν γράφει ο πίνακας (μετονομασία, νέο χρώμα) ΜΕΝΕΙ στο feed, με προειδοποίηση· έξω μένουν μόνο οι γνωστοί ξένοι.
+  const gone = Object.keys(own).filter(k => !all.some(v => skuOf(v) === k));
+  const unknown = [...new Set(keep.map(skuOf).filter(k => !Object.prototype.hasOwnProperty.call(own, k)))];
+  if (gone.length || unknown.length) console.error(`  [OWNPAGE] WARNING: ${product.handle}: λείπουν ${gone.join(', ') || '—'} · άγνωστοι ${unknown.map(k => k || '(κενός)').join(', ') || '—'} — ενημέρωσε το jewelry-own-pages.json.`);
+  // Η επιλογή που ξεχώριζε τα σχέδια δεν είναι πια επιλογή (αλλιώς θα έβγαινε ως μέγεθος). Το χρώμα μένει πάντα.
+  const vals = (list, n) => new Set(list.map(v => ((v.selectedOptions || []).find(o => o.name === n) || {}).value));
+  const names = [...new Set(all.flatMap(v => (v.selectedOptions || []).map(o => o.name)))];
+  const dead = names.filter(n => !/χρώμα|color|colour/i.test(n) && vals(keep, n).size === 1 && vals(all, n).size > 1);
+  // Φωτογραφίες: πρώτα της ίδιας της παραλλαγής, μετά όσες γράφει ο πίνακας για τον κωδικό της. Τίποτα από τη σειρά των αρχείων.
+  const file = src => (String(src).split('/').pop() || '').split('?')[0].toLowerCase();
+  const ownPhotos = v => {
+    const images = product.images || [];
+    const main = images.find(i => i.id === v.image_id);
+    if (!main) { console.error(`  [OWNPAGE] WARNING: ${product.handle} ${skuOf(v)}: χωρίς δική του φωτογραφία — δεν βγαίνει.`); return []; }
+    return [main.src, ...(own[skuOf(v)] || []).map(f => (images.find(i => file(i.src) === f) || {}).src).filter(s => s && s !== main.src)];
+  };
+  return {
+    variants: keep.map(v => ({ ...v, selectedOptions: (v.selectedOptions || []).filter(o => !dead.includes(o.name)) })),
+    ownPhotos,
+  };
+}
+
+// ─── DEFMETAL (25/12/2026) ───────────────────────────────────────────────────────────────────────────────────────────
+// Κόσμημα χωρίς επιλογή χρώματος έβγαινε πάντα «ασημί», και τα επιχρυσωμένα και η χάλκινη καρφίτσα 6005. Διαβάζουμε τον
+// ΙΔΙΟ πίνακα με το Skroutz (skroutz-jewelry-defaultcolour.json, απαντήσεις Εμμανουέλας 05/10/2026), μόνο για «Χρυσό» και
+// «Χάλκινο», δηλαδή όπου αλλάζει το ΜΕΤΑΛΛΟ. Λείπει ο πίνακας ⇒ όπως πριν. Kill-switch: FEED_NO_DEFMETAL=1.
+// Η καρφίτσα «ρόδι» (6054) περιμένει απάντηση της Εμμανουέλας (χρυσή ή ασημένια) και μένει όπως ήταν.
+const DEFMETAL_WAIT = new Set(['karfitsa-rodi']);
+const DEFMETAL = new Map();
+if (process.env.FEED_NO_DEFMETAL !== '1') {
+  try {
+    const j = JSON.parse(fs.readFileSync(path.join(__dirname, 'skroutz-jewelry-defaultcolour.json'), 'utf8'));
+    for (const [h, c] of Object.entries((j && j.labels) || {})) {
+      if (DEFMETAL_WAIT.has(h)) continue;
+      if (c === 'Χρυσό') DEFMETAL.set(h, { color: 'χρυσό', material: 'επιχρυσωμένο ασήμι 925' });
+      if (c === 'Χάλκινο') DEFMETAL.set(h, { color: 'χάλκινο', material: 'χαλκός' });
+    }
+    console.log(`  [DEFMETAL] ${DEFMETAL.size} κοσμήματα χωρίς επιλογή χρώματος, όχι ασημένια`);
+  } catch (e) {
+    console.error(`  [DEFMETAL] WARNING: skroutz-jewelry-defaultcolour.json δεν διαβάζεται (${e.message}) — όπως πριν.`);
+  }
+}
+
 // ============================================
 // BESTPRICE CATEGORY PATH MAPPING
 // ============================================
@@ -615,6 +684,7 @@ async function graphqlRequest(query, retries = 6) {
 // ============================================
 
 async function fetchProducts() {
+  let incomplete = null;   // γιατί σταμάτησε η ανάγνωση πριν το τέλος
   // Wait 30s before starting if running in CI (after other feeds consumed API budget)
   if (process.env.CI || process.env.GITHUB_ACTIONS) {
     console.log('⏳ Running in CI — waiting 30s for API rate limit recovery...\n');
@@ -656,11 +726,13 @@ async function fetchProducts() {
 
     try {
       const { data } = await graphqlRequest(query);
+      if (!data.errors && !data.data?.products?.pageInfo) data.errors = [{ message: 'answer without products' }];   // 25/12/2026: όχι «τέλος καταλόγου»
       if (data.errors) {
         consecutiveErrors++;
         console.error(`GraphQL errors (attempt ${consecutiveErrors}/3):`, data.errors[0]?.message || data.errors);
         if (consecutiveErrors >= 3) {
           console.error('Too many consecutive errors — aborting.');
+          incomplete = 'page ' + page + ': ' + (data.errors[0]?.message || 'GraphQL error');
           break;
         }
         // Wait extra before retrying this page
@@ -710,12 +782,16 @@ async function fetchProducts() {
       await new Promise(r => setTimeout(r, 300));
     } catch (error) {
       console.error(`Error: ${error.message}`);
+      incomplete = 'page ' + page + ': ' + error.message;
       break;
     }
   }
 
   console.log(`\nTotal products fetched: ${allProducts.length}\n`);
   await completeTruncatedProducts(allProducts);
+  // 24/12/2026: μισός κατάλογος = κανένα νέο αρχείο. Μένει το προηγούμενο, πλήρες (το βήμα έχει continue-on-error). Πριν γραφόταν αρχείο με όσα προϊόντα
+  // είχαν διαβαστεί, και τα υπόλοιπα χάνονταν από το κανάλι ως τον επόμενο γύρο. Διακόπτης: FEED_ALLOW_PARTIAL=1.
+  if (incomplete && process.env.FEED_ALLOW_PARTIAL !== '1') throw new Error(`INCOMPLETE CATALOGUE (${allProducts.length} products read, ${incomplete}) — no feed written, the previous file stays`);
   return allProducts;
 }
 
@@ -744,8 +820,17 @@ async function completeTruncatedProducts(allProducts) {
           }
         }
       }`;
-      const { data } = await graphqlRequest(q);
-      if (data.errors) throw new Error(data.errors[0]?.message || JSON.stringify(data.errors).slice(0, 120));
+      let data;
+      for (let t = 1; ; t++) {   // 25/12/2026: ένα κομμένο δίκτυο δεν αφήνει πια το κόσμημα με λίγες φωτογραφίες
+        try {
+          ({ data } = await graphqlRequest(q));
+          if (data.errors) throw new Error(data.errors[0]?.message || JSON.stringify(data.errors).slice(0, 120));
+          break;
+        } catch (e) {
+          if (t >= 3 || /throttled/i.test(e.message)) throw e;
+          await new Promise(r => setTimeout(r, t * 3000));
+        }
+      }
       const conn = data.data?.node?.[connName];
       if (!conn) throw new Error(`${connName}: empty node response`);
       conn.edges.forEach(e => out.push(e.node));
@@ -833,7 +918,7 @@ function generateBestPriceFeed(products) {
       return;
     }
 
-    const variants = product.variants || [];
+    const { variants, ownPhotos: _ownPhotos } = ownPageSplit(product);
     const images = product.images || [];
     const mainImage = images[0]?.src || '';
     const categoryPath = getBestPriceCategory(product.product_type);
@@ -960,13 +1045,19 @@ function generateBestPriceFeed(products) {
         colorImages = [mainImage];
       }
 
+      const _op = _ownPhotos ? _ownPhotos(repVariant) : null;   // OWNPAGE
+      if (_op) { if (!_op.length) { stats.noImage++; continue; } variantImage = _op[0]; colorImages = _op; }
+
       if (!variantImage) {
         stats.noImage++;
         continue;
       }
 
-      // Lowest price among in-stock variants of this group
-      const lowestPrice = Math.min(...groupVariants.map(v => parseFloat(v.price)));
+      // Η τιμή της παραλλαγής που διαφημίζεται (productId, τίτλος, φωτογραφία), όχι η χαμηλότερη της ομάδας (25/12/2026).
+      // Ίδιος κανόνας με το Skroutz v4.6 «repprice». Παλιά συμπεριφορά: BP_NO_REPPRICE=1.
+      const _minPrice = Math.min(...groupVariants.map(v => parseFloat(v.price)));
+      const lowestPrice = process.env.BP_NO_REPPRICE === '1' ? _minPrice : parseFloat(repVariant.price);
+      if (Math.abs(lowestPrice - _minPrice) > 0.001) console.log(`  [REPPRICE] ${product.handle} ${groupKey}: ${_minPrice.toFixed(2)} → ${lowestPrice.toFixed(2)}`);
 
       // Weight from representative variant
       const weightGrams = getWeightGrams(repVariant);
@@ -985,12 +1076,21 @@ function generateBestPriceFeed(products) {
         if (secondOpt) title = `${title} ${secondOpt}`;
       }
 
+      // DEFMETAL: μόνο όταν ούτε επιλογή ούτε πεδίο δίνει χρώμα.
+      const _dm = !getGreekColor(extractVariantColor(repVariant.selectedOptions)) && !getGreekColor(product.metafields.color)
+        ? DEFMETAL.get(product.handle) : null;
+      const emitColor = _dm ? _dm.color : color;
+      if (_dm) {
+        title = title.replace(/από ασήμι 925/, _dm.material === 'χαλκός' ? 'από χαλκό' : 'από επιχρυσωμένο ασήμι 925');
+        console.log(`  [DEFMETAL] ${product.handle}: ${color} → ${emitColor} · «${title}»`);
+      }
+
       // Build product XML
       let item = '';
       item += `    <product>\n`;
       item += `      <productId>${repVariant.id}</productId>\n`;
       item += `      <title><![CDATA[${title}]]></title>\n`;
-      item += `      <productURL>https://${DOMAIN}/products/${product.handle}</productURL>\n`;
+      item += `      <productURL>https://${DOMAIN}/products/${product.handle}${_ownPhotos ? '?variant=' + repVariant.id : ''}</productURL>\n`;   // OWNPAGE: αλλιώς η σελίδα μπορεί να ανοίξει στο άλλο σχέδιο
 
       // Images: color-correct only (v2.0)
       item += `      <imageURL>${escapeXml(colorImages[0] || variantImage || mainImage)}</imageURL>\n`;
@@ -1021,7 +1121,7 @@ function generateBestPriceFeed(products) {
       if (repVariant.sku) stats.withMPN++;
 
       // Color (always present)
-      item += `      <color>${escapeXml(color)}</color>\n`;
+      item += `      <color>${escapeXml(emitColor)}</color>\n`;
       if (color !== 'ασημί') stats.withColor++;
 
       // Size (for rings: all available sizes across ALL variants, not just this color)
@@ -1177,4 +1277,4 @@ const args = process.argv.slice(2);
 const options = {
   validate: args.includes('--validate') || args.includes('-v')
 };
-generateFeed(options).catch(console.error);
+generateFeed(options).catch(e => { console.error(e); process.exitCode = 1; });

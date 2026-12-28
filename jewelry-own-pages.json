@@ -1,0 +1,90 @@
+{
+ "generated": "2026-12-25",
+ "source": "S133 [INVENTORY-SYNC]: every option of the live catalogue 25/12/2026 that changes design, price or photo; two independent reviewers; every photo looked at one by one",
+ "scope": "Shop pages that also offer, as an option, something that is NOT what the page title says: the design of another page (stone, one or three triangles) or one half of a set (camera or chair alone). In Skroutz, BestPrice and GLAMI such a page sells only what its title says. handle -> own: SKU -> photos, besides the one tied to the variant, that show exactly that jewel in that metal; other: SKUs that this page must not advertise. A SKU in neither list stays in the feed, with a warning in the log. All photos on a model show the gold-plated ones, also when the file name says ashmenia, so the silver ones have none. Known and left out on purpose (same price, made to order): andriko-skoulariki-trigono / -tetragono / -stroggylo, skoularikia-ear-pins-zircon / -polyxrwmq-zircon.",
+ "pages": {
+  "kremasta-trigonika-skoularikia": {
+   "own": {
+    "1382G": [
+     "epixryswmena-kremasta-trigwnika-skoylarikia-apo-ashmi-925-kosmhmata-emmanuela-806712.jpg",
+     "epixryswmena-kremasta-trigwnika-skoylarikia-apo-ashmi-925-kosmhmata-emmanuela-153816.jpg"
+    ],
+    "1382S": []
+   },
+   "other": [
+    "1385G",
+    "1385S"
+   ]
+  },
+  "karfota-trigonika-skoularikia": {
+   "own": {
+    "1385G": [
+     "epixryswmena-trigwnika-skoylarikia-apo-ashmi-925-kosmhmata-emmanuela-476576.jpg",
+     "epixryswmena-trigwnika-skoylarikia-apo-ashmi-925-kosmhmata-emmanuela-772134.jpg",
+     "ashmenia-trigwnika-skoylarikia-apo-ashmi-925-kosmhmata-emmanuela-269021.jpg"
+    ],
+    "1385S": []
+   },
+   "other": [
+    "1382G",
+    "1382S"
+   ]
+  },
+  "kremasta-skoularikia-mauros-onyxas": {
+   "own": {
+    "1375G": [
+     "epixryswmena-kremasta-skoylarikia-me-mayro-onyxa-apo-ashmi-925-kosmhmata-emmanuela-974387.jpg",
+     "ashmenia-kremasta-skoylarikia-me-mayro-onyxa-apo-ashmi-925-kosmhmata-emmanuela-446990.jpg"
+    ],
+    "1375S": []
+   },
+   "other": [
+    "1386G",
+    "1386S",
+    "1387G",
+    "1387S"
+   ]
+  },
+  "kremasta-skoularikia-mother-of-pearl": {
+   "own": {
+    "1386G": [
+     "epixryswmena-kremasta-skoylarikia-me-mother-of-pearl-apo-ashmi-925-kosmhmata-emmanuela-944790.jpg",
+     "epixryswmena-kremasta-skoylarikia-me-mother-of-pearl-apo-ashmi-925-kosmhmata-emmanuela-993756.jpg"
+    ],
+    "1386S": []
+   },
+   "other": [
+    "1375G",
+    "1375S",
+    "1387G",
+    "1387S"
+   ]
+  },
+  "kremasta-skoularikia-lapis-lazuli": {
+   "own": {
+    "1387G": [
+     "il_fullxfull.5740163162_o09h.jpg"
+    ],
+    "1387S": []
+   },
+   "other": [
+    "1375G",
+    "1375S",
+    "1386G",
+    "1386S"
+   ]
+  },
+  "andriko-kremasto-karekla-kamera": {
+   "own": {
+    "LU634CpeCIBI1935pe": [
+     "texnoderma-50cm-kremasto-mentagion-kamera-karekla-apo-ashmi-925-kosmhmata-emmanuela-899709.jpg",
+     "texnoderma-50cm-kremasto-mentagion-kamera-karekla-apo-ashmi-925-kosmhmata-emmanuela-913092.jpg"
+    ]
+   },
+   "other": [
+    "CIBI1935pe",
+    "LU634Cpe"
+   ]
+  }
+ }
+}

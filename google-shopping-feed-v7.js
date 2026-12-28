@@ -1,5 +1,28 @@
 /**
- * Google Shopping Feed Generator v11.13 for EMMANUELA
+ * Google Shopping Feed Generator v11.14 for EMMANUELA
+ *
+ * v11.14 (2026-12-24 — [SEO] lane · LOCAL candidate, deployed only after Bill's explicit ok) — FEWER QUESTIONS, NO SILENT LOSS:
+ *   The Admin API limit (2,000 points, +100 per second) is SHARED by all the tools of the shop. One run of v11.13 asks for
+ *   about 130,000 points and keeps the limit empty for 20+ minutes. Measured 24/12/2026: run 51643514428 lost 5 batches of
+ *   translations (175 IL items in English, 35 RO items with an English word, 3 Danish batches without visible harm) and
+ *   still ended green; run 51648518786 gave up after 29 seconds, so the Google files stayed old.
+ *   T1 option names: the feed keeps ONE translation per name, the one of the LAST option value that has any. v11.13 asked
+ *       all 2,633 option values in every language to find 344 names. Now each name is asked from its last option value
+ *       backwards until a translation is found. A name that is only a number («54») is never asked: the feed shows the
+ *       number of the shop.
+ *   T2 patience: a throttled request is retried for up to 5 minutes (it was 29 seconds), at most 25 minutes in one run; an
+ *       HTML error page, a 5xx, a broken connection or 2 minutes of silence is retried too (they used to end the request
+ *       at once, or hang). The time a silent server takes counts in both limits.
+ *   T3 a batch of translations that still fails stops the run. v11.13 printed one line and wrote the feeds without it.
+ *       The files of the languages already written stay new, the others keep their previous XML, the workflow says so.
+ *   T4 room for the others: a request waits while fewer than 1,000 points are left. Two requests can leave together, so
+ *       it is usually, not always, 1,000 (at most 20 seconds per try and 20 minutes per run: it can never block the job).
+ *   T5 a run that stops before its end is a FAILURE: a connection cut in the middle of an answer used to end the program
+ *       with exit code 0. This one has no switch.
+ *   GS_OLD_FETCH=1 = v11.13 (T1–T4 off).
+ *   S1 the size in the language of the market: 126 items of every feed outside Greece said it in Greek («Ανοιχτή γάμπα»,
+ *       «Περίμετρος λαιμού»). Same chain as the title: this language → English → as in the shop. The Greek feed and plain
+ *       numbers do not change. GS_NO_SIZE_LANG=1 = v11.13.
  *
  * v11.13 (2026-12-24 — [SEO] lane · LOCAL candidate, deployed only after Bill's explicit ok) — COLOUR OF THE JEWEL:
  *   C1 normalizeColor() dropped every option value longer than 25 characters and let the FIRST table key that appears
@@ -434,8 +457,8 @@ let BF_PRICES = null;                                   // Map variantId → { p
 {
   const set = ['GS_LEGACY_CAPS', 'GS_NO_VARIANTMEDIA', 'GS_NO_PKGFILTER', 'GS_NO_PHOTOEXCL', 'GS_NO_OTHERCOLOUR',
     'GS_NO_LIFESTYLE_GUARD', 'GS_LEGACY_PRICING', 'GS_APPLY_PHOTOGATE', 'GS_APPLY_DROPENTRIES',
-    'GS_BORROW_METAL_ONLY', 'GS_SHIPPING_SOFTFAIL', 'GS_ALLOW_MISSING_SHARED', 'GS_NO_ONLINESTORE_GUARD', 'GS_NO_DEFCOLOUR', 'GS_NO_COLOUR_HEAD', 'GS_NO_CUTOFF', 'GS_NO_BF', 'GS_NO_HOLIDAYS'].filter(envOn);
-  console.log(`⚙️  v11.13 · API ${API_VERSION} · switches: ${set.length ? set.join(', ') : 'none'} · ` +
+    'GS_BORROW_METAL_ONLY', 'GS_SHIPPING_SOFTFAIL', 'GS_ALLOW_MISSING_SHARED', 'GS_NO_ONLINESTORE_GUARD', 'GS_NO_DEFCOLOUR', 'GS_NO_COLOUR_HEAD', 'GS_NO_CUTOFF', 'GS_NO_BF', 'GS_NO_HOLIDAYS', 'GS_OLD_FETCH', 'GS_NO_SIZE_LANG'].filter(envOn);
+  console.log(`⚙️  v11.14 · API ${API_VERSION} · switches: ${set.length ? set.join(', ') : 'none'} · ` +
     `GS_BIGPRODUCT_MODE=${BIGPRODUCT_MODE} (product ids: ${[...BIGPRODUCT_IDS].join(',') || 'none'})` +
     `${LEGACY_CAPS && BIGPRODUCT_MODE !== 'legacy' ? ' → legacy, forced by GS_LEGACY_CAPS' : ''} · ` +
     `GS_EXTRA_IMAGES_CAP=${EXTRA_IMAGES_CAP} · GS_MIN_ITEMS=${MIN_ITEMS}`);
@@ -1316,21 +1339,49 @@ function httpsRequest(options, postData = null) {
   return new Promise((resolve, reject) => {
     const req = https.request(options, (res) => {
       const chunks = [];
+      res.on('error', reject);   // v11.14 T5: cut in the middle of an answer — the promise never settled and the program ended with 0
       res.on('data', chunk => chunks.push(chunk));
       res.on('end', () => {
         try {
           const data = Buffer.concat(chunks).toString('utf8');
           resolve({ data: JSON.parse(data), statusCode: res.statusCode, headers: res.headers });
-        } catch (e) { reject(new Error(`Parse error: ${e.message}`)); }
+        } catch (e) { reject(new Error(`Parse error (HTTP ${res.statusCode}): ${e.message}`)); }
       });
     });
     req.on('error', reject);
+    if (!OLD_FETCH) req.setTimeout(REQUEST_SILENCE_MS, () => req.destroy(new Error('no answer in 2 minutes')));   // v11.14 T2
     if (postData) req.write(postData);
     req.end();
   });
 }
 
 let _servedVersionWarned = false;   // v11.5 (B1)
+
+// v11.14 T2 + T4 — kill-switch GS_OLD_FETCH=1 = v11.13
+const OLD_FETCH = envOn('GS_OLD_FETCH');
+const SIZE_LANG_ON = !envOn('GS_NO_SIZE_LANG');         // v11.14 S1
+const RETRY_WAITS_MS = [2000, 4000, 8000, 15000];        // then 15 s each time
+const REQUEST_SILENCE_MS = 120 * 1000;                   // a half-open connection used to hang until the job was killed
+const RETRY_REQUEST_MAX_MS = 5 * 60 * 1000;              // one request
+const RETRY_RUN_MAX_MS = 25 * 60 * 1000;                 // the whole run (the job stops at 120 minutes)
+const ROOM_POINTS = 1000;                                // usually left for the other tools: a single query may cost up to 1,000
+const ROOM_REQUEST_MAX_MS = 20 * 1000;
+const ROOM_RUN_MAX_MS = 20 * 60 * 1000;
+const _api = { left: null, at: 0, rate: 100, max: 2000, requests: 0, points: 0, retryMs: 0, roomMs: 0, retries: 0 };
+const pause = ms => new Promise(r => setTimeout(r, ms));
+
+// how long to wait so that ROOM_POINTS are left (0 = go now); pure, tested offline
+function roomWaitMs(api, nowMs) {
+  if (api.left === null || api.roomMs >= ROOM_RUN_MAX_MS) return 0;
+  const room = Math.min(ROOM_POINTS, api.max / 2);
+  const left = Math.min(api.max, api.left + api.rate * (nowMs - api.at) / 1000);
+  return left >= room ? 0 : Math.min(ROOM_REQUEST_MAX_MS, Math.ceil((room - left) / api.rate * 1000));
+}
+// the next wait after a failed try, or null = give up; pure, tested offline
+function retryWaitMs(attempt, waitedMs, runMs) {
+  if (waitedMs >= RETRY_REQUEST_MAX_MS || runMs >= RETRY_RUN_MAX_MS) return null;
+  return RETRY_WAITS_MS[Math.min(attempt, RETRY_WAITS_MS.length - 1)];
+}
 
 // v11.5: optional GraphQL `variables` (a request without them sends exactly the same bytes as before).
 async function graphqlRequest(query, maxRetries = 4, variables = undefined) {
@@ -1340,6 +1391,7 @@ async function graphqlRequest(query, maxRetries = 4, variables = undefined) {
     method: 'POST',
     headers: { 'X-Shopify-Access-Token': ACCESS_TOKEN, 'Content-Type': 'application/json' }
   };
+  if (!OLD_FETCH) return patientRequest(options, JSON.stringify(variables ? { query, variables } : { query }));   // v11.14 T2 + T4
   for (let attempt = 0; attempt <= maxRetries; attempt++) {
     const result = await httpsRequest(options, JSON.stringify(variables ? { query, variables } : { query }));
     // v11.5 (B1): Shopify silently serves ANOTHER version when the requested one is unsupported — say so, once
@@ -1360,6 +1412,41 @@ async function graphqlRequest(query, maxRetries = 4, variables = undefined) {
     // v11.5 (B4): still throttled after the last retry = a FAILURE, never data (it used to be returned as data)
     if (isThrottled) throw new Error(`Shopify THROTTLED after ${maxRetries} retries — giving up (fail-closed)`);
     return result;
+  }
+}
+
+// v11.14 T2 + T4: same request, same answer; only when it leaves and how long it keeps trying are different
+async function patientRequest(options, body) {
+  let waited = 0;
+  for (let attempt = 0; ; attempt++) {
+    const room = roomWaitMs(_api, Date.now());
+    if (room) { _api.roomMs += room; await pause(room); }
+    let result = null, why = '';
+    const sentAt = Date.now();
+    try { result = await httpsRequest(options, body); } catch (e) { why = String(e.message).replace(/\s+/g, ' ').slice(0, 120); }
+    if (result) {
+      _api.requests++;
+      const served = result.headers && result.headers['x-shopify-api-version'];
+      if (served && served !== API_VERSION && !_servedVersionWarned) {
+        _servedVersionWarned = true;
+        console.warn(`\n⚠️  WARN: requested Shopify API ${API_VERSION} but was SERVED ${served} — update API_VERSION to a supported version.`);
+      }
+      const cost = result.data?.extensions?.cost, status = cost?.throttleStatus;
+      if (cost?.actualQueryCost > 0) _api.points += cost.actualQueryCost;
+      if (status && status.currentlyAvailable >= 0 && status.restoreRate > 0) {
+        Object.assign(_api, { left: status.currentlyAvailable, at: Date.now(), rate: status.restoreRate, max: status.maximumAvailable || 2000 });
+      }
+      const code = Array.isArray(result.data?.errors) ? result.data.errors[0]?.extensions?.code : '';
+      if (result.statusCode === 429 || code === 'THROTTLED') why = 'throttled';
+      else if (result.statusCode >= 500 || code === 'INTERNAL_SERVER_ERROR') why = `HTTP ${result.statusCode} ${code || ''}`.trim();
+      else return result;
+    }
+    const wait = retryWaitMs(attempt, waited, _api.retryMs);
+    if (wait === null) throw new Error(`Shopify: ${why === 'throttled' ? 'THROTTLED' : why} — gave up after ${attempt + 1} tries and ${Math.round(waited / 1000)} s (fail-closed)`);
+    process.stdout.write(` [${why === 'throttled' ? 'throttled' : why}, retry in ${wait / 1000}s]`);
+    const spent = wait + Math.max(0, Date.now() - sentAt);   // the silence before the failure counts too
+    waited += spent; _api.retryMs += spent; _api.retries++;
+    await pause(wait);
   }
 }
 
@@ -2081,6 +2168,7 @@ async function fetchProductTranslations(products, locale) {
     
     try {
       const { data } = await graphqlRequest(`query { ${queries} }`);
+      if (!OLD_FETCH) assertTranslationAnswer(data, `product translations «${locale}»`);   // v11.14 T3
       if (data.data) {
         batch.forEach((product, idx) => {
           const result = data.data[`p${idx}`];
@@ -2092,14 +2180,76 @@ async function fetchProductTranslations(products, locale) {
       }
       process.stdout.write(`\r   Products: ${Math.min(i + batchSize, products.length)}/${products.length}`);
       await new Promise(r => setTimeout(r, 400));
-    } catch (error) { console.error(`\n   ⚠️ Error: ${error.message}`); }
+    } catch (error) { console.error(`\n   ⚠️ Error: ${error.message}`); if (!OLD_FETCH) throw error; }   // v11.14 T3: was swallowed
   }
   console.log(`\n   ✅ Product translations: ${Object.keys(translations).length}\n`);
   return translations;
 }
 
+// v11.14 T3 — an answer without data, or with errors, is a failure and never «no translation»
+function assertTranslationAnswer(data, what) {
+  if (data && data.data && !data.errors) return;
+  throw new Error(`${what}: ${JSON.stringify((data && data.errors) || 'no data').slice(0, 300)} (fail-closed)`);
+}
+
+// v11.14 T1 — name → translation, exactly as the full scan gives it: the one of the LAST option value that has any.
+// byName: Map(name → its option values in catalogue order) · ask(gids) → Map(gid → translation). Pure, tested offline.
+const PLAIN_NUMBER_RE = /^\s*\d+(?:[.,]\d+)?\s*$/;
+async function lastTranslationPerName(byName, ask, batchSize) {
+  const found = {};
+  let open = [...byName.keys()].filter(name => !PLAIN_NUMBER_RE.test(name));
+  for (let done = 0, take = 1; open.length; done += take, take *= 2) {       // 1, 2, 4, 8 … option values per name and round
+    const round = [];
+    for (const name of open) {
+      const gids = byName.get(name), end = gids.length - done;
+      for (let i = end - 1; i >= Math.max(0, end - take); i--) round.push({ name, gid: gids[i] });   // the last one first
+    }
+    if (!round.length) break;
+    const hit = {};
+    for (let i = 0; i < round.length; i += batchSize) {
+      const part = round.slice(i, i + batchSize);
+      const got = await ask(part.map(x => x.gid));
+      for (const x of part) if (hit[x.name] === undefined && got.get(x.gid)) hit[x.name] = got.get(x.gid);
+    }
+    Object.assign(found, hit);
+    open = open.filter(name => hit[name] === undefined && byName.get(name).length > done + take);
+  }
+  return found;
+}
+
+async function fetchOptionNameTranslations(products, locale) {
+  const byName = new Map(), seen = new Set();
+  for (const product of products) for (const option of product.options || []) for (const value of option.values || []) {
+    if (seen.has(value.gid)) continue;
+    seen.add(value.gid);
+    if (!byName.has(value.name)) byName.set(value.name, []);
+    byName.get(value.name).push(value.gid);
+  }
+  let asked = 0;
+  const translations = await lastTranslationPerName(byName, async gids => {
+    const queries = gids.map((gid, idx) => `
+      ov${idx}: translatableResource(resourceId: "${gid}") {
+        translations(locale: "${locale}") { key value }
+      }
+    `).join('\n');
+    const { data } = await graphqlRequest(`query { ${queries} }`);
+    assertTranslationAnswer(data, `option names «${locale}»`);
+    asked += gids.length;
+    await pause(400);
+    const got = new Map();
+    gids.forEach((gid, idx) => {
+      const name = data.data[`ov${idx}`]?.translations?.find(t => t.key === 'name');
+      if (name?.value) got.set(gid, name.value);
+    });
+    return got;
+  }, 50);
+  console.log(`\n   ✅ Option value translations: ${Object.keys(translations).length} of ${byName.size} names (asked ${asked} of ${seen.size} option values)\n`);
+  return translations;
+}
+
 async function fetchOptionValueTranslations(products, locale) {
   console.log(`🌐 Fetching OPTION VALUE translations for locale: ${locale}...`);
+  if (!OLD_FETCH) return fetchOptionNameTranslations(products, locale);   // v11.14 T1 + T3
   const translations = {};
   const optionValues = [];
   
@@ -2779,6 +2929,8 @@ function generateFeedForMarket(products, translations, market, shippingRates, pr
         // v8.2: Extract size for ALL products with size options (not just rings)
         ringSize = getSize(variant.selectedOptions);
         if (ringSize) stats.withSize++;
+        // v11.14 S1: the size in the language of the market, through the same chain as the title
+        if (ringSize && SIZE_LANG_ON) ringSize = translations.optionValues[ringSize] || translations.englishFallback?.optionValues?.[ringSize] || ringSize;
       }
       
       const fullTitle = variantSuffix ? `${translatedTitle} - ${variantSuffix}` : translatedTitle;
@@ -3224,7 +3376,9 @@ async function generateAllFeeds() {
   });
 
   console.log(`\n✅ Total: ${results.length} feeds generated (${SPOKE_COUNTRIES.size} spoke countries handled via hub shipping)`);
-  console.log(`📁 Location: ${OUTPUT_DIR}\n`);
+  console.log(`📁 Location: ${OUTPUT_DIR}`);
+  if (!OLD_FETCH) console.log(`🔌 Admin API: ${_api.requests} requests, ${_api.points} points · waited ${Math.round(_api.roomMs / 1000)} s to leave room, ${Math.round(_api.retryMs / 1000)} s in ${_api.retries} retries (v11.14)`);
+  console.log('');
 }
 
 function listMarkets() {
@@ -3271,7 +3425,7 @@ function runSelftest() {
   const skipped = [];
   const t = (name, cond) => { if (cond) pass++; else { fail++; console.error(`   ✗ FAIL: ${name}`); } };
   const cdn = f => `https://cdn.shopify.com/s/files/1/0277/0183/7859/files/${f}?v=1767371094`;
-  console.log('\n🧪 v11.13 self-test (offline)\n');
+  console.log('\n🧪 v11.14 self-test (offline)\n');
 
   // 0d. v11.12 — L1: a market must ask a locale the store HAS. An unknown locale returns 0 translations and the feed
   // silently falls back to English (NO asked 'nb' for months; the store has 'no'). List = shopLocales of 08/12/2026:
@@ -3638,6 +3792,33 @@ function runSelftest() {
     }
   }
 
+  // v11.14 T2/T4 — the two clocks (pure functions), each with a control
+  {
+    const api = (left, extra) => ({ left, at: 1000, rate: 100, max: 2000, roomMs: 0, ...extra });
+    t('T4: before the first answer nothing waits', roomWaitMs(api(null), 1000) === 0);
+    t('T4: 300 left ⇒ 7 s until 1,000 are left', roomWaitMs(api(300), 1000) === 7000);
+    t('T4: the points that came back meanwhile count (300 left, 5 s ago ⇒ 2 s)', roomWaitMs(api(300), 6000) === 2000);
+    t('T4: 1,000 left ⇒ go', roomWaitMs(api(1000), 1000) === 0);
+    t('T4: never more than 20 s for one request, even with nothing left and a slow limit', roomWaitMs(api(0, { rate: 10 }), 1000) === 20000);
+    t('T4: a smaller limit (1,000) keeps half of it free, so it can never wait forever', roomWaitMs(api(500, { max: 1000 }), 1000) === 0);
+    t('T4: after 20 minutes in total it stops waiting', roomWaitMs(api(0, { roomMs: ROOM_RUN_MAX_MS }), 1000) === 0);
+    let waited = 0, tries = 0; for (let w; (w = retryWaitMs(tries, waited, waited)) !== null; tries++) waited += w;
+    t('T2: one request is retried for 5 minutes (v11.13: 4 retries, 29 s)', waited >= RETRY_REQUEST_MAX_MS && waited < RETRY_REQUEST_MAX_MS + 15000 && tries > 20);
+    t('T2: after 25 minutes of retries in the run it gives up at once', retryWaitMs(0, 0, RETRY_RUN_MAX_MS) === null);
+  }
+  // v11.14 T3 — what counts as an answer
+  {
+    const bad = d => { try { assertTranslationAnswer(d, 'x'); return false; } catch (e) { return /fail-closed/.test(e.message); } };
+    t('T3: errors, no data and null are failures', bad({ errors: [{ message: 'x' }] }) && bad({ data: { p0: null }, errors: [{ message: 'x' }] }) && bad({}) && bad(null));
+    t('T3: control — an answer without translations is an answer', !bad({ data: { p0: { translations: [] } } }));
+    t('T3 wiring: both translation readers stop on a failure', /if \(!OLD_FETCH\) throw error/.test(fetchProductTranslations.toString()) && /assertTranslationAnswer/.test(fetchProductTranslations.toString()) && /assertTranslationAnswer/.test(fetchOptionNameTranslations.toString()));
+  }
+  // v11.14 S1 wiring
+  t('S1: the size goes through the title chain, after it is counted and only when the switch allows it', SIZE_LANG_ON === !envOn('GS_NO_SIZE_LANG') && /if \(ringSize && SIZE_LANG_ON\) ringSize = translations\.optionValues\[ringSize\]/.test(generateFeedForMarket.toString()));
+  // v11.14 T1 wiring
+  t(`T1: this run asks ${OLD_FETCH ? 'every option value (GS_OLD_FETCH=1)' : 'each name once'}`, OLD_FETCH === envOn('GS_OLD_FETCH') && /if \(!OLD_FETCH\) return fetchOptionNameTranslations/.test(fetchOptionValueTranslations.toString()));
+  t('T1: only a plain number is skipped', PLAIN_NUMBER_RE.test('54') && PLAIN_NUMBER_RE.test('16,5') && !PLAIN_NUMBER_RE.test('54 EU') && !PLAIN_NUMBER_RE.test('50 cm') && !PLAIN_NUMBER_RE.test('Μικρό'));
+
   console.log(`🧪 self-test: ${pass} passed, ${fail} failed` + (skipped.length ? ` · skipped: ${skipped.join('; ')}` : '') + '\n');
   return fail === 0;
 }
@@ -3650,6 +3831,14 @@ function failRun(e) {
   process.exitCode = 1;   // v11.5: the old .catch(console.error) exited 0, so the workflow never saw a failure
 }
 
+// v11.14 T5: the program can only end well by finishing
+let _finished = false;
+process.on('exit', () => {
+  if (_finished || process.exitCode) return;
+  console.error(`\n🔴 GENERATOR STOPPED before its end — ${_filesWritten} feed file(s) written by this run; every other file keeps its previous XML.`);
+  process.exitCode = 1;
+});
+
 // CLI
 const arg = process.argv[2];
 if (!arg) {
@@ -3658,7 +3847,7 @@ if (!arg) {
   process.exit(1);
 }
 
-if (arg.toLowerCase() === 'list') listMarkets();
-else if (arg.toLowerCase() === 'selftest') process.exitCode = runSelftest() ? 0 : 1;
-else if (arg.toLowerCase() === 'all') generateAllFeeds().catch(failRun);
-else generateFeed(arg).catch(failRun);
+if (arg.toLowerCase() === 'list') { listMarkets(); _finished = true; }
+else if (arg.toLowerCase() === 'selftest') { process.exitCode = runSelftest() ? 0 : 1; _finished = true; }
+else if (arg.toLowerCase() === 'all') generateAllFeeds().then(() => { _finished = true; }).catch(failRun);
+else generateFeed(arg).then(() => { _finished = true; }).catch(failRun);

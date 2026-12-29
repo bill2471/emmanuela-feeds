@@ -419,6 +419,24 @@ if (process.env.FEED_NO_DEFMETAL !== '1') {
   }
 }
 
+// ─── PHOTO GATE (25/12/2026) ─────────────────────────────────────────────────────────────────────────────────────────
+// Ίδιος κανόνας με το FEED GATE v3 του BestPrice (Bill 04/09/2026): όταν καμία παραλλαγή ενός χρώματος δεν έχει δική της
+// φωτογραφία και το κόσμημα βγαίνει σε πάνω από ένα χρώμα, η πρώτη φωτογραφία δείχνει άλλο χρώμα ⇒ δεν βγαίνει, εκτός αν
+// η ετικέτα της Εμμανουέλας (jewelry-photocolor.json) λέει ότι δείχνει ακριβώς αυτό. Kill-switch: GLAMI_NO_GATE=1.
+const GATE_LABELS = new Map();
+const GATE_COLOUR_TO_LABEL = { 'ασημί': 'Ασημί', 'χρυσό': 'Χρυσό', 'ροζ': 'Ροζ', 'μαύρο': 'Μαύρο', 'πολύχρωμο': 'Πολύχρωμο' };
+if (process.env.GLAMI_NO_GATE !== '1') {
+  // Χωρίς τις ετικέτες θα έφευγαν σιωπηλά και όσες καταχωρίσεις σώζονται από ετικέτα ⇒ αν το αρχείο δεν διαβαστεί, σταματά με σφάλμα και μένει το προηγούμενο feed.
+  const j = JSON.parse(fs.readFileSync(path.join(__dirname, 'jewelry-photocolor.json'), 'utf8'));
+  for (const [f, c] of Object.entries((j && j.labels) || j || {})) if (typeof c === 'string' && c !== '__NONE__') GATE_LABELS.set(f, c);
+  if (!GATE_LABELS.size) throw new Error('[GATE] jewelry-photocolor.json: καμία ετικέτα, το feed δεν γράφεται');
+}
+function wrongMetalPhoto(entryGroups, colour, mainImage) {
+  if (process.env.GLAMI_NO_GATE === '1' || new Set(Object.values(entryGroups).map(x => x.greekColor)).size < 2) return false;
+  const label = GATE_LABELS.get((String(mainImage).split('/').pop() || '').split('?')[0]);
+  return !(label && label === GATE_COLOUR_TO_LABEL[colour]);
+}
+
 // ============================================
 // MATERIAL TRANSLATIONS (for PARAM)
 // ============================================
@@ -898,6 +916,7 @@ function generateGlamiFeed(products) {
       const _peRaws = photoExclRaws(group.variants);
       if (isDroppedEntry(product.handle, _peRaws)) { stats.photoExclDropped = (stats.photoExclDropped || 0) + 1; return; }
       if (waitsForOwnPhoto(product.handle, _peRaws, group.variants)) { stats.waitPhoto = (stats.waitPhoto || 0) + 1; return; }
+      if (!group.variants.some(v => v.image_id && images.some(i => i.id === v.image_id)) && wrongMetalPhoto(entryGroups, group.greekColor, mainImage)) { stats.gateDropped = (stats.gateDropped || 0) + 1; return; }
       stats.feedEntries++;
 
       // Stats

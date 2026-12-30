@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <mywebstore>
-  <created_at>2026-12-29 17:40</created_at>
+  <created_at>2026-12-30 00:02</created_at>
   <products>
       <product>
         <id>31372692389923</id>
@@ -636,7 +636,7 @@
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[1219-Χρυσό]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>3</quantity>
+        <quantity>4</quantity>
         <color>Χρυσό</color>
         <size>One Size</size>
         <weight>2</weight>
@@ -12102,7 +12102,7 @@ Boho chic ear jackets με αλυσίδα ροζάριο και πέτρες τ�
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[6017]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>2</quantity>
+        <quantity>4</quantity>
         <color>Πολύχρωμο</color>
         <size>One Size</size>
         <weight>2</weight>
@@ -36501,7 +36501,7 @@ Minimal καρφωτά σκουλαρίκια ράβδοι, που συνδυά�
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[1311M-Χρυσό]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>3</quantity>
+        <quantity>4</quantity>
         <color>Χρυσό</color>
         <size>One Size</size>
         <weight>2</weight>
@@ -55940,7 +55940,7 @@ Minimal σκουλαρίκια jackets φίδια που συνδυάζουν π
         <mpn><![CDATA[1KL847LNABE5]]></mpn>
         <ean>5212033613200</ean>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>4</quantity>
+        <quantity>5</quantity>
         <color>Μπεζ</color>
         <size>36,38,39,42</size>
         <variations>
@@ -55957,7 +55957,7 @@ Minimal σκουλαρίκια jackets φίδια που συνδυάζουν π
             <variationid>40480003424413</variationid>
             <availability>Παράδοση 1 έως 3 ημέρες</availability>
             <size>38</size>
-            <quantity>1</quantity>
+            <quantity>2</quantity>
             <manufacturersku><![CDATA[1KL847LNABE7]]></manufacturersku>
             <mpn><![CDATA[1KL847LNABE7]]></mpn>
             <ean>5212033613248</ean>
@@ -59334,9 +59334,9 @@ Minimal σκουλαρίκια jackets φίδια που συνδυάζουν π
         <mpn><![CDATA[1LI47MANLNABE10]]></mpn>
         <ean>5212033634809</ean>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>9</quantity>
+        <quantity>8</quantity>
         <color>Μπεζ</color>
-        <size>43,44,45,46,47</size>
+        <size>43,45,46,47</size>
         <variations>
           <variation>
             <variationid>40480142065821</variationid>
@@ -59346,15 +59346,6 @@ Minimal σκουλαρίκια jackets φίδια που συνδυάζουν π
             <manufacturersku><![CDATA[1LI47MANLNABE10]]></manufacturersku>
             <mpn><![CDATA[1LI47MANLNABE10]]></mpn>
             <ean>5212033634809</ean>
-          </variation>
-          <variation>
-            <variationid>40480142164125</variationid>
-            <availability>Παράδοση 1 έως 3 ημέρες</availability>
-            <size>44</size>
-            <quantity>1</quantity>
-            <manufacturersku><![CDATA[1LI47MANLNABE11]]></manufacturersku>
-            <mpn><![CDATA[1LI47MANLNABE11]]></mpn>
-            <ean>5212033634816</ean>
           </variation>
           <variation>
             <variationid>40480142295197</variationid>
@@ -59384,7 +59375,7 @@ Minimal σκουλαρίκια jackets φίδια που συνδυάζουν π
             <ean>5212033600064</ean>
           </variation>
         </variations>
-        <description><![CDATA[Ανδρικά σανδάλια παντόφλες "Θησέας". Χειροποίητα δερμάτινα σανδάλια EMMANUELA. Χρώμα: Μπεζ. Διαθέσιμα νούμερα: 43,44,45,46,47.]]></description>
+        <description><![CDATA[Ανδρικά σανδάλια παντόφλες "Θησέας". Χειροποίητα δερμάτινα σανδάλια EMMANUELA. Χρώμα: Μπεζ. Διαθέσιμα νούμερα: 43,45,46,47.]]></description>
         <shipping>0</shipping>
       </product>
       <product>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <store>
-  <date>2026-12-30 21:04</date>
+  <date>2026-12-31 11:16</date>
   <products>
     <product>
       <productId>31372692389923</productId>
@@ -11748,7 +11748,7 @@
         <img2>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/ashmenia-skoylarikia-cuffs-petala-apo-ashmi-925-kosmhmata-emmanuela-934460.jpg?v=1767362968</img2>
         <img3>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/ashmenia-skoylarikia-cuffs-petala-apo-ashmi-925-kosmhmata-emmanuela-962917.jpg?v=1767362973</img3>
       </imagesURL>
-      <price>59.00</price>
+      <price>64.00</price>
       <category_path>Κοσμήματα-&gt;Σκουλαρίκια-&gt;Γυναικεία σκουλαρίκια</category_path>
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
@@ -18725,6 +18725,91 @@
       <MPN>3054M</MPN>
       <color>ασημί</color>
       <weight>20</weight>
+      <shipping>0</shipping>
+    </product>
+    <product>
+      <productId>62476816318798</productId>
+      <title><![CDATA[Βραχιόλι βράχια χειροποίητο από επιχρυσωμένο ασήμι 925]]></title>
+      <productURL>https://emmanuela.gr/products/braxioli-braxia</productURL>
+      <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/3053G-product-1.jpg?v=1798641946</imageURL>
+      <imagesURL>
+        <img1>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/3053G-product-1.jpg?v=1798641946</img1>
+        <img2>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/3053P-lifestyle-1-ai-1x1.jpg?v=1798641946</img2>
+        <img3>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/3053G-product-2.jpg?v=1798641946</img3>
+        <img4>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/3053P-lifestyle-2-ai-1x1.jpg?v=1798641945</img4>
+        <img5>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/3053G-product-3.jpg?v=1798641945</img5>
+      </imagesURL>
+      <price>119.00</price>
+      <category_path>Κοσμήματα-&gt;Βραχιόλια-&gt;Γυναικεία βραχιόλια</category_path>
+      <availability>Παράδοση σε 1-3 ημέρες</availability>
+      <stock>Y</stock>
+      <brand>Emmanuela - handcrafted for you</brand>
+      <MPN>3053G</MPN>
+      <color>χρυσό</color>
+      <weight>15</weight>
+      <shipping>0</shipping>
+    </product>
+    <product>
+      <productId>62476816351566</productId>
+      <title><![CDATA[Βραχιόλι βράχια χειροποίητο από ασήμι 925]]></title>
+      <productURL>https://emmanuela.gr/products/braxioli-braxia</productURL>
+      <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/3053S-product-1.jpg?v=1798641946</imageURL>
+      <imagesURL>
+        <img1>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/3053S-product-1.jpg?v=1798641946</img1>
+        <img2>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/3053S-product-2.jpg?v=1798641945</img2>
+        <img3>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/3053S-product-3.jpg?v=1798641945</img3>
+        <img4>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/3053S-product-4.jpg?v=1798641945</img4>
+      </imagesURL>
+      <price>119.00</price>
+      <category_path>Κοσμήματα-&gt;Βραχιόλια-&gt;Γυναικεία βραχιόλια</category_path>
+      <availability>Παράδοση σε 1-3 ημέρες</availability>
+      <stock>Y</stock>
+      <brand>Emmanuela - handcrafted for you</brand>
+      <MPN>3053S</MPN>
+      <color>ασημί</color>
+      <weight>15</weight>
+      <shipping>0</shipping>
+    </product>
+    <product>
+      <productId>62476816384334</productId>
+      <title><![CDATA[Βραχιόλι βράχια χειροποίητο από ροζ επιχρυσωμένο ασήμι 925]]></title>
+      <productURL>https://emmanuela.gr/products/braxioli-braxia</productURL>
+      <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/3053R-product-1.jpg?v=1798641946</imageURL>
+      <imagesURL>
+        <img1>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/3053R-product-1.jpg?v=1798641946</img1>
+        <img2>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/3053R-product-2.jpg?v=1798641946</img2>
+        <img3>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/3053R-product-3.jpg?v=1798641946</img3>
+        <img4>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/3053R-product-4.jpg?v=1798641946</img4>
+      </imagesURL>
+      <price>119.00</price>
+      <category_path>Κοσμήματα-&gt;Βραχιόλια-&gt;Γυναικεία βραχιόλια</category_path>
+      <availability>Παράδοση σε 1-3 ημέρες</availability>
+      <stock>Y</stock>
+      <brand>Emmanuela - handcrafted for you</brand>
+      <MPN>3053R</MPN>
+      <color>ροζ</color>
+      <weight>15</weight>
+      <shipping>0</shipping>
+    </product>
+    <product>
+      <productId>62476816417102</productId>
+      <title><![CDATA[Βραχιόλι βράχια χειροποίητο μαύρο από ασήμι 925]]></title>
+      <productURL>https://emmanuela.gr/products/braxioli-braxia</productURL>
+      <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/3053X-product-1.jpg?v=1798641946</imageURL>
+      <imagesURL>
+        <img1>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/3053X-product-1.jpg?v=1798641946</img1>
+        <img2>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/3053X-product-2.jpg?v=1798641945</img2>
+        <img3>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/3053X-product-3.jpg?v=1798641946</img3>
+        <img4>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/3053X-product-4.jpg?v=1798641945</img4>
+      </imagesURL>
+      <price>119.00</price>
+      <category_path>Κοσμήματα-&gt;Βραχιόλια-&gt;Γυναικεία βραχιόλια</category_path>
+      <availability>Παράδοση σε 1-3 ημέρες</availability>
+      <stock>Y</stock>
+      <brand>Emmanuela - handcrafted for you</brand>
+      <MPN>3053X</MPN>
+      <color>μαύρο</color>
+      <weight>15</weight>
       <shipping>0</shipping>
     </product>
   </products>

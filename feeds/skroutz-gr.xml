@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <mywebstore>
-  <created_at>2027-01-01 07:34</created_at>
+  <created_at>2027-01-01 17:53</created_at>
   <products>
       <product>
         <id>31372692389923</id>
@@ -610,7 +610,7 @@
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[1219-Ροζ]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>4</quantity>
+        <quantity>3</quantity>
         <color>Ροζ</color>
         <size>One Size</size>
         <weight>2</weight>
@@ -58312,9 +58312,9 @@ Minimal σκουλαρίκια jackets φίδια που συνδυάζουν π
         <mpn><![CDATA[1LI72MANLBRBR7]]></mpn>
         <ean>5212033634267</ean>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>4</quantity>
+        <quantity>3</quantity>
         <color>Καφέ</color>
-        <size>40,43,44,47</size>
+        <size>40,43,44</size>
         <variations>
           <variation>
             <variationid>40480057950365</variationid>
@@ -58343,17 +58343,8 @@ Minimal σκουλαρίκια jackets φίδια που συνδυάζουν π
             <mpn><![CDATA[1LI72MANLBRBR11]]></mpn>
             <ean>5212033634304</ean>
           </variation>
-          <variation>
-            <variationid>43873670004965</variationid>
-            <availability>Παράδοση 1 έως 3 ημέρες</availability>
-            <size>47</size>
-            <quantity>1</quantity>
-            <manufacturersku><![CDATA[1LI72MANLBRBR14]]></manufacturersku>
-            <mpn><![CDATA[1LI72MANLBRBR14]]></mpn>
-            <ean>5212033600101</ean>
-          </variation>
         </variations>
-        <description><![CDATA[Ανδρικά σανδάλια παντόφλες "Ποσειδών". Χειροποίητα δερμάτινα σανδάλια EMMANUELA. Χρώμα: Καφέ. Διαθέσιμα νούμερα: 40,43,44,47.]]></description>
+        <description><![CDATA[Ανδρικά σανδάλια παντόφλες "Ποσειδών". Χειροποίητα δερμάτινα σανδάλια EMMANUELA. Χρώμα: Καφέ. Διαθέσιμα νούμερα: 40,43,44.]]></description>
         <shipping>0</shipping>
       </product>
       <product>
@@ -58428,7 +58419,7 @@ Minimal σκουλαρίκια jackets φίδια που συνδυάζουν π
         <mpn><![CDATA[1LI72MANLNABE13]]></mpn>
         <ean>5212033626170</ean>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>4</quantity>
+        <quantity>3</quantity>
         <color>Μπεζ</color>
         <size>46,47</size>
         <variations>
@@ -58445,7 +58436,7 @@ Minimal σκουλαρίκια jackets φίδια που συνδυάζουν π
             <variationid>43873669972197</variationid>
             <availability>Παράδοση 1 έως 3 ημέρες</availability>
             <size>47</size>
-            <quantity>2</quantity>
+            <quantity>1</quantity>
             <manufacturersku><![CDATA[1LI72MANLNABE14]]></manufacturersku>
             <mpn><![CDATA[1LI72MANLNABE14]]></mpn>
             <ean>5212033600125</ean>

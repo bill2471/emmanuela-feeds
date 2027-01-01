@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <mywebstore>
-  <created_at>2026-12-31 17:43</created_at>
+  <created_at>2027-01-01 00:01</created_at>
   <products>
       <product>
         <id>31372692389923</id>
@@ -27679,7 +27679,7 @@ Ear jackets που αλλάζουν κάθε look! Χειροποίητα σκο
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[LU22-Ασημί-Τεχνόδερμα]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>4</quantity>
+        <quantity>3</quantity>
         <color>Γκρι</color>
         <size>One Size</size>
         <weight>1</weight>
@@ -56830,9 +56830,9 @@ Minimal σκουλαρίκια jackets φίδια που συνδυάζουν π
         <mpn><![CDATA[1KL37LMUNA6]]></mpn>
         <ean>5212033612685</ean>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>4</quantity>
+        <quantity>3</quantity>
         <color>Μουσταρδί</color>
-        <size>37,39</size>
+        <size>37</size>
         <variations>
           <variation>
             <variationid>40480016892061</variationid>
@@ -56843,17 +56843,8 @@ Minimal σκουλαρίκια jackets φίδια που συνδυάζουν π
             <mpn><![CDATA[1KL37LMUNA6]]></mpn>
             <ean>5212033612685</ean>
           </variation>
-          <variation>
-            <variationid>40480018006173</variationid>
-            <availability>Παράδοση 1 έως 3 ημέρες</availability>
-            <size>39</size>
-            <quantity>1</quantity>
-            <manufacturersku><![CDATA[1KL37LMUNA8]]></manufacturersku>
-            <mpn><![CDATA[1KL37LMUNA8]]></mpn>
-            <ean>5212033612722</ean>
-          </variation>
         </variations>
-        <description><![CDATA[Σανδάλια παντόφλες "Ευγενία". Χειροποίητα δερμάτινα σανδάλια EMMANUELA. Χρώμα: Μουσταρδί. Διαθέσιμα νούμερα: 37,39.]]></description>
+        <description><![CDATA[Σανδάλια παντόφλες "Ευγενία". Χειροποίητα δερμάτινα σανδάλια EMMANUELA. Χρώμα: Μουσταρδί. Διαθέσιμα νούμερα: 37.]]></description>
         <shipping>0</shipping>
       </product>
       <product>
@@ -56907,46 +56898,6 @@ Minimal σκουλαρίκια jackets φίδια που συνδυάζουν π
           </variation>
         </variations>
         <description><![CDATA[Σανδάλια παντόφλες "Ευγενία". Χειροποίητα δερμάτινα σανδάλια EMMANUELA. Χρώμα: Κοραλί. Διαθέσιμα νούμερα: 39,40,41.]]></description>
-        <shipping>0</shipping>
-      </product>
-      <product>
-        <id>40480018628765</id>
-        <name><![CDATA[Σανδάλια παντόφλες "Ευγενία" - Κόκκινο]]></name>
-        <link><![CDATA[https://emmanuela.shoes/products/greek-leather-sandals-eugene-coral?variant=40480018628765]]></link>
-        <image><![CDATA[https://cdn.shopify.com/s/files/1/0579/9975/3373/products/dermatina-sandalia-pantofles-eygenia-emmanuela-handcrafted-for-you-sandalia-pantofles-eygenia-164062_24854d16-90ce-444f-9811-2fd083764096.jpg?v=1627295150]]></image>
-        <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0579/9975/3373/products/emmanuela-handcrafted-for-you-slide-on-h-band-sandalen-eugene-aus-rosegold-leder-emmanuela-handcrafted-for-you-261400.jpg?v=1627041571]]></additionalimage>
-        <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0579/9975/3373/products/dermatina-sandalia-pantofles-eygenia-emmanuela-handcrafted-for-you-sandalia-pantofles-eygenia-375116.jpg?v=1627295148]]></additionalimage>
-        <category><![CDATA[Μόδα > Γυναικεία Παπούτσια > Παντόφλες]]></category>
-        <price_with_vat>26.90</price_with_vat>
-        <vat>24.00</vat>
-        <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
-        <mpn><![CDATA[1KL37LRNA8]]></mpn>
-        <ean>5212033612593</ean>
-        <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>5</quantity>
-        <color>Κόκκινο</color>
-        <size>39,41</size>
-        <variations>
-          <variation>
-            <variationid>40480018628765</variationid>
-            <availability>Παράδοση 1 έως 3 ημέρες</availability>
-            <size>39</size>
-            <quantity>1</quantity>
-            <manufacturersku><![CDATA[1KL37LRNA8]]></manufacturersku>
-            <mpn><![CDATA[1KL37LRNA8]]></mpn>
-            <ean>5212033612593</ean>
-          </variation>
-          <variation>
-            <variationid>40480024101021</variationid>
-            <availability>Παράδοση 1 έως 3 ημέρες</availability>
-            <size>41</size>
-            <quantity>4</quantity>
-            <manufacturersku><![CDATA[1KL37LRNA10]]></manufacturersku>
-            <mpn><![CDATA[1KL37LRNA10]]></mpn>
-            <ean>5212033612630</ean>
-          </variation>
-        </variations>
-        <description><![CDATA[Σανδάλια παντόφλες "Ευγενία". Χειροποίητα δερμάτινα σανδάλια EMMANUELA. Χρώμα: Κόκκινο. Διαθέσιμα νούμερα: 39,41.]]></description>
         <shipping>0</shipping>
       </product>
       <product>
@@ -57017,6 +56968,37 @@ Minimal σκουλαρίκια jackets φίδια που συνδυάζουν π
           </variation>
         </variations>
         <description><![CDATA[Σανδάλια παντόφλες "Ευγενία". Χειροποίητα δερμάτινα σανδάλια EMMANUELA. Χρώμα: Τιρκουάζ. Διαθέσιμα νούμερα: 40.]]></description>
+        <shipping>0</shipping>
+      </product>
+      <product>
+        <id>40480024101021</id>
+        <name><![CDATA[Σανδάλια παντόφλες "Ευγενία" - Κόκκινο]]></name>
+        <link><![CDATA[https://emmanuela.shoes/products/greek-leather-sandals-eugene-coral?variant=40480024101021]]></link>
+        <image><![CDATA[https://cdn.shopify.com/s/files/1/0579/9975/3373/products/dermatina-sandalia-pantofles-eygenia-emmanuela-handcrafted-for-you-sandalia-pantofles-eygenia-164062_24854d16-90ce-444f-9811-2fd083764096.jpg?v=1627295150]]></image>
+        <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0579/9975/3373/products/emmanuela-handcrafted-for-you-slide-on-h-band-sandalen-eugene-aus-rosegold-leder-emmanuela-handcrafted-for-you-261400.jpg?v=1627041571]]></additionalimage>
+        <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0579/9975/3373/products/dermatina-sandalia-pantofles-eygenia-emmanuela-handcrafted-for-you-sandalia-pantofles-eygenia-375116.jpg?v=1627295148]]></additionalimage>
+        <category><![CDATA[Μόδα > Γυναικεία Παπούτσια > Παντόφλες]]></category>
+        <price_with_vat>26.90</price_with_vat>
+        <vat>24.00</vat>
+        <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
+        <mpn><![CDATA[1KL37LRNA10]]></mpn>
+        <ean>5212033612630</ean>
+        <availability>Παράδοση 1 έως 3 ημέρες</availability>
+        <quantity>4</quantity>
+        <color>Κόκκινο</color>
+        <size>41</size>
+        <variations>
+          <variation>
+            <variationid>40480024101021</variationid>
+            <availability>Παράδοση 1 έως 3 ημέρες</availability>
+            <size>41</size>
+            <quantity>4</quantity>
+            <manufacturersku><![CDATA[1KL37LRNA10]]></manufacturersku>
+            <mpn><![CDATA[1KL37LRNA10]]></mpn>
+            <ean>5212033612630</ean>
+          </variation>
+        </variations>
+        <description><![CDATA[Σανδάλια παντόφλες "Ευγενία". Χειροποίητα δερμάτινα σανδάλια EMMANUELA. Χρώμα: Κόκκινο. Διαθέσιμα νούμερα: 41.]]></description>
         <shipping>0</shipping>
       </product>
       <product>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <store>
-  <date>2026-12-31 15:00</date>
+  <date>2027-01-01 00:27</date>
   <products>
     <product>
       <productId>40479784239261</productId>
@@ -3856,23 +3856,6 @@
       <shipping>0</shipping>
     </product>
     <product>
-      <productId>40480018628765</productId>
-      <title><![CDATA[Emmanuela Σανδάλια παντόφλες "Ευγενία" - Κόκκινο]]></title>
-      <productURL>https://emmanuela.shoes/products/greek-leather-sandals-eugene-coral</productURL>
-      <imageURL>https://cdn.shopify.com/s/files/1/0579/9975/3373/products/dermatina-sandalia-pantofles-eygenia-emmanuela-handcrafted-for-you-sandalia-pantofles-eygenia-718796.jpg?v=1627385934</imageURL>
-      <price>39.00</price>
-      <category_path>Μόδα-&gt;Γυναικεία Παπούτσια-&gt;Παντόφλες</category_path>
-      <availability>Παράδοση σε 1-3 ημέρες</availability>
-      <stock>Y</stock>
-      <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>1KL37LRNA8</MPN>
-      <color>κόκκινο</color>
-      <size>39,41</size>
-      <weight>1000</weight>
-      <EAN>5212033612593</EAN>
-      <shipping>0</shipping>
-    </product>
-    <product>
       <productId>40480021840029</productId>
       <title><![CDATA[Emmanuela Σανδάλια παντόφλες "Ευγενία" - Τιρκουάζ]]></title>
       <productURL>https://emmanuela.shoes/products/greek-leather-sandals-eugene-coral</productURL>
@@ -3887,6 +3870,23 @@
       <size>40</size>
       <weight>1000</weight>
       <EAN>5212033612487</EAN>
+      <shipping>0</shipping>
+    </product>
+    <product>
+      <productId>40480024101021</productId>
+      <title><![CDATA[Emmanuela Σανδάλια παντόφλες "Ευγενία" - Κόκκινο]]></title>
+      <productURL>https://emmanuela.shoes/products/greek-leather-sandals-eugene-coral</productURL>
+      <imageURL>https://cdn.shopify.com/s/files/1/0579/9975/3373/products/dermatina-sandalia-pantofles-eygenia-emmanuela-handcrafted-for-you-sandalia-pantofles-eygenia-718796.jpg?v=1627385934</imageURL>
+      <price>39.00</price>
+      <category_path>Μόδα-&gt;Γυναικεία Παπούτσια-&gt;Παντόφλες</category_path>
+      <availability>Παράδοση σε 1-3 ημέρες</availability>
+      <stock>Y</stock>
+      <brand>Emmanuela - handcrafted for you</brand>
+      <MPN>1KL37LRNA10</MPN>
+      <color>κόκκινο</color>
+      <size>41</size>
+      <weight>1000</weight>
+      <EAN>5212033612630</EAN>
       <shipping>0</shipping>
     </product>
     <product>
